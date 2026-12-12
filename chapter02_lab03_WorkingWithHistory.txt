@@ -1,0 +1,303 @@
+===== Lab session: 2026-12-12 15:32 =====
+danesmith03@server1:~$ history
+    1  sudo systemctl poweroff
+    2  clear
+    3  cd
+    4  pwd
+    5  ls
+    6  ls > /dev/null
+    7  ls ilwehgi> /dev/null
+    8  ls ilwehgi 2>/dev/null
+    9  ls ilwehgi /etc 2>/dev/null
+   10  ls ilwehgi /etc 2>/dev/null > output
+   11  cat output
+   12  echo hello > output
+   13  cat output
+   14  ls >> output
+   15  cat output
+   16  ls -R /.
+   17  ls -R /. | less
+   18  ls > /dev/tty1
+   19  sudo ls > /dev/tty1
+   20  exit
+   21  timels
+   22  time ls
+   23  time cd Desktop/
+   24  cd ..
+   25  which time
+   26  type time
+   27  echo $PATH
+   28  /usr/bin/time ls
+   29  ls
+   30  mkdir Desktop/labs
+   31  cd Desktop/labs/
+   32  ssh-keygen -t ed25519 "smidane022@gmail.com"
+   33  ssh-keygen -t ed25519 -C "smidane022@gmail.com"
+   34  cat /home/danesmith03/.ssh/id_ed25519.pub
+   35  clear
+   36  cat /home/danesmith03/.ssh/id_ed25519.pub
+   37  git init
+   38  touch README.md
+   39  git add .
+   40  git status
+   41  git commit -m "initial commit"
+   42  git remote add origin git@github.com:aegioka/rhcsa-practice-labs.git
+   43  git branch -M main
+   44  git push -u origin main
+   45  git log --oneline
+   46  clear
+   47  cd ../..
+   48  cd Desktop/
+   49  cd .
+   50  cd ./
+   51  cd home
+   52  cd ../..
+   53  cd ..
+   54  cd Desktop/
+   55  cd ...
+   56  cd ../
+   57  cd Desktop/
+   58  cd home
+   59  ls
+   60  cd danesmith03/
+   61  ls
+   62  cd Desktop/
+   63  cd ../
+   64  ls
+   65  clear
+   66  ls
+   67  ls Desktop/
+   68  script -aq Desktop/labs/chapter02_lab02_UsingIORedirectionAndPipes.txt
+   69  clear
+   70  ls
+   71  cd Desktop/
+   72  cd labs/
+   73  ls
+   74  less chapter02_lab02_UsingIORedirectionAndPipes.txt
+   75  git switch -c file-transfer-temp
+   76  git add chapter02_lab02_UsingIORedirectionAndPipes.txt
+   77  git commit -m "temp filetransfer"
+   78  git config --global --edit
+   79  git status
+   80  git log --oneline
+   81  git status
+   82  ls
+   83  git add .
+   84  git status
+   85  git switch main
+   86  git status
+   87  git switch file-transfer-temp
+   88  git add .
+   89  git status
+   90  ls -la
+   91  git branch
+   92  git ls-files
+   93  git status
+   94  git switch main
+   95  git status
+   96  git log -help
+   97  git log
+   98  git switch file-transfer-temp
+   99  git log
+  100  git push origin main
+  101  git push origin file-transfer-temp
+  102  ls
+  103  cd Desktop
+  104  ls
+  105  lsmod | grep vboxguest
+  106  sudo dnf install gcc make perl bzip2 elfutils-libelf-devel kernel-devel-$(uname -r)
+  107  lsmod | grep vboxguest
+  108  sudo dnf install libXt libXmu
+  109  sudo reboot
+  110  cd Desktop/labs
+  111  ls
+  112  cat chapter02_lab02_UsingIORedirectionAndPipes.txt
+  113  less chapter02_lab02_UsingIORedirectionAndPipes.txt
+  114  sudo mkdir -p /mnt/cdrom
+  115  sudo mount /dev/sr0 /mnt/cdrom
+  116  ls /mnt/cdrom
+  117  sudo sh /mnt/cdrom/VBoxLinuxAdditions.run
+  118  sudo reboot
+  119  lsblk
+  120  lsmod | grep vboxguest
+  121  cd Desktop/
+  122  sudo dnf install git tmux /usr/bin/script
+  123  git clone https://github.com/aegioka/labHelper.git
+  124  mkdir -p ~/.bashrc.d
+  125  cp labHelper/lab.sh ~/.bashrc.d/
+  126  source ~/.bashrc~
+  127  mkdir -p ~/.bashrc.d
+  128  cp labHelper/lab.sh ~/.bashrc.d/
+  129  source ~/.bashrc~
+  130  source ~/.bashrc
+  131  type lab
+  132  ls
+  133  cd labs
+  134  ls
+  135  > chapter02_lab02_UsingIORedirectionAndPipes.txt
+  136  cat chapter02_lab02_UsingIORedirectionAndPipes.txt
+  137  clear
+  138  cd
+  139  lab in Desktop/labs/chapter02_lab02_UsingIORedirectionAndPipes.txt
+  140  sudo dnf install git tmux /usr/bin/script
+  141  ls
+  142  cat Desktop/labs/chapter02_lab02_UsingIORedirectionAndPipes.txt
+  143  clear
+  144  lab in
+  145  lab in Desktop/labs/chapter02_lab02_UsingIORedirectionAndPipes.txt
+  146  pwd
+  147  ls
+  148  ls > /dev/null
+  149  ls ilwehgi > /dev/null
+  150  ls ilwehgi 2> /dev/null
+  151  ls ilwehgi /etc 2> /dev/null
+  152  ls ilwehgi /etc
+  153  ls ilwehgi /etc 2> /dev/null > output
+  154  cat output
+  155  echo hello > output
+  156  cat output
+  157  ls >> output
+  158  cat output
+  159  ls -R /.
+  160  ls -R /. | less
+  161  ls > /dev/tty1
+  162  lab out
+  163  less Desktop/labs/chapter02_lab02_UsingIORedirectionAndPipes.txt
+  164  cd Desktop/labs
+  165  ls
+  166  git status
+  167  git switch main
+  168  git switch -f main
+  169  git branch -D file-transfer-temp
+  170  git push origin --delete file-transfer-temp
+  171  git status
+  172  ls
+  173  git branch
+  174  git stash list
+  175  git log --all --oneline -- chapter02_lab02_UsingIORedirectionAndPipes.txt
+  176  git fsck --lost-found
+  177  grep -rl "lab out\|Lab session" .git/lost-found/
+  178  ls
+  179  git restore --source=b348fbd -- chapter02_lab02_UsingIORedirectionAndPipes.txt
+  180  cat chapter02_lab02_UsingIORedirectionAndPipes.txt
+  181  ls
+  182  git branch
+  183  git branches
+  184  git branch -a
+  185  git add chapter02_lab02_UsingIORedirectionAndPipes.txt
+  186  git log --oneline
+  187  git status
+  188  git commit -m "Lab 2-2: Using IO Redirection and Pipes"
+  189  cat chapter02_lab02_UsingIORedirectionAndPipes.txt
+  190  rm chapter02_lab02_UsingIORedirectionAndPipes.txt
+  191  git status
+  192  cd ../..
+  193  lab in Desktop/labs/chapter02_lab02_UsingIORedirectionAndPipes.txt
+  194  pwd
+  195  ls
+  196  ls > /dev/null
+  197  ls ilwehgi > /dev/null
+  198  ls ilwehgi 2> /dev/null
+  199  ls ilwehgi /etc 2 > /dev/null
+  200  ls ilwehgi /etc 2 > /dev/null > output
+  201  ls ilwehgi /etc 2> /dev/null > output
+  202  cat output
+  203  echo hello> output
+  204  cat output
+  205  ls >> output
+  206  cat output
+  207  ls -R /.
+  208  ls -R /. | less
+  209  ls > /dev/tty1
+  210  lab out
+  211  cd Desktop/labs
+  212  ls
+  213  cat chapter02_lab02_UsingIORedirectionAndPipes.txt
+  214  git status
+  215  git log --oneline
+  216  git add ,
+  217  git commit -m "Lab 2-2: Using IO Redirection and Pipes"
+  218  git log --oneline
+  219  git add .
+  220  git commit -m "Lab 2-2: Using IO Redirection and Pipes"
+  221  git log --oneline
+  222  git push origin main
+  223  git reset --soft 758ee5e
+  224  git commit -m "Lab 2-2: Using IO Redirection and Pipes"
+  225  git push
+  226  git fetch
+  227  git log --oneline --stat main..origin/main
+  228  git diff 7778d2e main
+  229  git push --force-with-lease
+  230  git log --oneline
+  231  ls
+  232  git status
+  233  cd Desktop/
+  234  cd labs
+  235  cd
+  236  ls Desktop/labs
+  237  lab in Desktop/labs/chapter02_lab03_WorkingWithHistory.txt
+  238  history
+danesmith03@server1:~$ ls
+Desktop    Downloads  output    Public     Videos
+Documents  Music      Pictures  Templates
+danesmith03@server1:~$ pwd
+/home/danesmith03
+danesmith03@server1:~$ cat /etc/host
+cat: /etc/host: No such file or directory
+danesmith03@server1:~$ cat /etc/hosts
+# Loopback entries; do not change.
+# For historical reasons, localhost precedes localhost.localdomain:
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+# See hosts(5) for proper format and other examples:
+# 192.168.1.10 foo.example.org foo
+# 192.168.1.13 bar.example.org bar
+danesmith03@server1:~$ ls -l
+total 4
+drwxr-xr-x. 4 danesmith03 danesmith03 35 Dec 12 12:11 Desktop
+drwxr-xr-x. 2 danesmith03 danesmith03  6 Dec 11 00:18 Documents
+drwxr-xr-x. 2 danesmith03 danesmith03  6 Dec 11 00:18 Downloads
+drwxr-xr-x. 2 danesmith03 danesmith03  6 Dec 11 00:18 Music
+-rw-r--r--. 1 danesmith03 danesmith03 80 Dec 12 12:48 output
+drwxr-xr-x. 2 danesmith03 danesmith03  6 Dec 11 00:18 Pictures
+drwxr-xr-x. 2 danesmith03 danesmith03  6 Dec 11 00:18 Public
+drwxr-xr-x. 2 danesmith03 danesmith03  6 Dec 11 00:18 Templates
+drwxr-xr-x. 2 danesmith03 danesmith03  6 Dec 11 00:18 Videos
+danesmith03@server1:~$ ls
+Desktop    Downloads  output    Public     Videos
+Documents  Music      Pictures  Templates
+danesmith03@server1:~$ history | grep cat
+   11  cat output
+   13  cat output
+   15  cat output
+   34  cat /home/danesmith03/.ssh/id_ed25519.pub
+   36  cat /home/danesmith03/.ssh/id_ed25519.pub
+  112  cat chapter02_lab02_UsingIORedirectionAndPipes.txt
+  136  cat chapter02_lab02_UsingIORedirectionAndPipes.txt
+  142  cat Desktop/labs/chapter02_lab02_UsingIORedirectionAndPipes.txt
+  154  cat output
+  156  cat output
+  158  cat output
+  180  cat chapter02_lab02_UsingIORedirectionAndPipes.txt
+  189  cat chapter02_lab02_UsingIORedirectionAndPipes.txt
+  202  cat output
+  204  cat output
+  206  cat output
+  213  cat chapter02_lab02_UsingIORedirectionAndPipes.txt
+  241  cat /etc/host
+  242  cat /etc/hosts
+  245  history | grep cat
+danesmith03@server1:~$ !242
+cat /etc/hosts
+# Loopback entries; do not change.
+# For historical reasons, localhost precedes localhost.localdomain:
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+# See hosts(5) for proper format and other examples:
+# 192.168.1.10 foo.example.org foo
+# 192.168.1.13 bar.example.org bar
+danesmith03@server1:~$ history -c
+danesmith03@server1:~$ history
+    1  history
+danesmith03@server1:~$
