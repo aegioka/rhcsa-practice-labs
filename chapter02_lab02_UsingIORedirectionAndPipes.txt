@@ -1,0 +1,2952 @@
+===== Lab session: 2026-12-12 12:49 =====
+danesmith03@server1:~$ pwd
+/home/danesmith03
+danesmith03@server1:~$ ls
+Desktop    Downloads  output    Public     Videos
+Documents  Music      Pictures  Templates
+danesmith03@server1:~$ ls > /dev/null
+danesmith03@server1:~$ ls ilwehgi > /dev/null
+ls: cannot access 'ilwehgi': No such file or directory
+danesmith03@server1:~$ ls ilwehgi 2> /dev/null
+danesmith03@server1:~$ ls ilwehgi /etc 2 > /dev/null
+ls: cannot access 'ilwehgi': No such file or directory
+ls: cannot access '2': No such file or directory
+danesmith03@server1:~$ ls ilwehgi /etc 2 > /dev/null > output
+ls: cannot access 'ilwehgi': No such file or directory
+ls: cannot access '2': No such file or directory
+danesmith03@server1:~$ ls ilwehgi /etc 2> /dev/null > output
+danesmith03@server1:~$ cat output
+/etc:
+adjtime
+aliases
+alsa
+alternatives
+anacrontab
+asound.conf
+at.deny
+audit
+authselect
+avahi
+bash_completion.d
+bashrc
+bindresvport.blacklist
+binfmt.d
+bluetooth
+brlapi.key
+brltty
+brltty.conf
+chromium
+chrony.conf
+cifs-utils
+cockpit
+colord
+containers
+credstore
+credstore.encrypted
+cron.d
+cron.daily
+cron.deny
+cron.hourly
+cron.monthly
+crontab
+cron.weekly
+crypto-policies
+crypttab
+csh.cshrc
+csh.login
+cups
+cupshelpers
+dbus-1
+dconf
+debuginfod
+default
+depmod.d
+dhcp
+DIR_COLORS
+DIR_COLORS.lightbgcolor
+dnf
+dnsmasq.conf
+dnsmasq.d
+dracut.conf
+dracut.conf.d
+egl
+enscript.cfg
+environment
+ethertypes
+exports
+favicon.png
+filesystems
+firefox
+firewalld
+flatpak
+fonts
+foomatic
+fprintd.conf
+fstab
+fuse.conf
+fwupd
+gcrypt
+gdm
+geoclue
+glvnd
+gnome-remote-desktop
+gnupg
+GREP_COLORS
+groff
+group
+group-
+grub2.cfg
+grub.d
+gshadow
+gshadow-
+gss
+host.conf
+hostname
+hosts
+hp
+inittab
+inputrc
+insights-client
+ipp-usb
+iproute2
+iscsi
+issue
+issue.d
+issue.net
+kdump
+kdump.conf
+kernel
+keys
+keyutils
+krb5.conf
+krb5.conf.d
+ld.so.cache
+ld.so.conf
+ld.so.conf.d
+libaudit.conf
+libblockdev
+libibverbs.d
+libnl
+libssh
+locale.conf
+localtime
+login.defs
+logrotate.conf
+logrotate.d
+lsm
+lvm
+machine-id
+magic
+mailcap
+makedumpfile.conf.sample
+man_db.conf
+mcelog
+microcode_ctl
+mime.types
+mke2fs.conf
+modprobe.d
+modules-load.d
+motd
+motd.d
+mtab
+multipath
+nanorc
+netconfig
+NetworkManager
+networks
+nftables
+nsswitch.conf
+nvme
+openldap
+opt
+os-release
+ostree
+PackageKit
+pam.d
+paperspecs
+passwd
+passwd-
+pbm2ppa.conf
+pkcs11
+pkgconfig
+pki
+plymouth
+pm
+pnm2ppa.conf
+polkit-1
+popt.d
+printcap
+profile
+profile.d
+protocols
+pulse
+qemu-ga
+ras
+rc.d
+rc.local
+reader.conf.d
+redhat-release
+request-key.conf
+request-key.d
+resolv.conf
+rhc
+rhsm
+rpc
+rpm
+rsyncd.conf
+rsyslog.conf
+rsyslog.d
+rwtab.d
+samba
+sane.d
+sasl2
+security
+selinux
+services
+sestatus.conf
+setroubleshoot
+sgml
+shadow
+shadow-
+shells
+skel
+smartmontools
+sos
+speech-dispatcher
+ssh
+ssl
+sssd
+statetab.d
+subgid
+subgid-
+subuid
+subuid-
+sudo.conf
+sudoers
+sudoers.d
+sudo-ldap.conf
+swid
+sysconfig
+sysctl.conf
+sysctl.d
+systemd
+system-release
+system-release-cpe
+terminfo
+tmpfiles.d
+tpm2-tss
+trusted-key.key
+tuned
+udev
+udisks2
+updatedb.conf
+UPower
+vconsole.conf
+vimrc
+virc
+vmware-tools
+vulkan
+wgetrc
+wireplumber
+wpa_supplicant
+X11
+xattr.conf
+xdg
+xml
+yggdrasil
+yggdrasil-worker-package-manager
+yum
+yum.conf
+yum.repos.d
+danesmith03@server1:~$ echo hello> output
+danesmith03@server1:~$ cat output
+hello
+danesmith03@server1:~$ ls >> output
+danesmith03@server1:~$ cat output
+hello
+Desktop
+Documents
+Downloads
+Music
+output
+Pictures
+Public
+Templates
+Videos
+danesmith03@server1:~$ ls -R /.
+/.:
+afs  boot  etc   lib    media  opt   root  sbin  sys  usr
+bin  dev   home  lib64  mnt    proc  run   srv   tmp  var
+
+/./afs:
+
+/./boot:
+config-6.12.0-264.25.1.el10_3.x86_64
+config-6.12.0-55.9.1.el10_0.x86_64
+efi
+grub2
+initramfs-0-rescue-b654850f31794cb785756ef681be3717.img
+initramfs-6.12.0-264.25.1.el10_3.x86_64.img
+initramfs-6.12.0-264.25.1.el10_3.x86_64kdump.img
+initramfs-6.12.0-55.9.1.el10_0.x86_64.img
+initramfs-6.12.0-55.9.1.el10_0.x86_64kdump.img
+loader
+symvers-6.12.0-264.25.1.el10_3.x86_64.xz
+symvers-6.12.0-55.9.1.el10_0.x86_64.xz
+System.map-6.12.0-264.25.1.el10_3.x86_64
+System.map-6.12.0-55.9.1.el10_0.x86_64
+vmlinuz-0-rescue-b654850f31794cb785756ef681be3717
+vmlinuz-6.12.0-264.25.1.el10_3.x86_64
+vmlinuz-6.12.0-55.9.1.el10_0.x86_64
+
+/./boot/efi:
+EFI
+
+/./boot/efi/EFI:
+redhat
+ls: cannot open directory '/./boot/efi/EFI/redhat': Permission denied
+ls: cannot open directory '/./boot/grub2': Permission denied
+
+/./boot/loader:
+entries
+ls: cannot open directory '/./boot/loader/entries': Permission denied
+
+/./dev:
+autofs              lp0       sr0     tty30  tty57        vcs4
+block               lp1       stderr  tty31  tty58        vcs5
+bsg                 lp2       stdin   tty32  tty59        vcs6
+bus                 lp3       stdout  tty33  tty6         vcsa
+cdrom               mapper    tty     tty34  tty60        vcsa1
+char                mcelog    tty0    tty35  tty61        vcsa2
+console             mem       tty1    tty36  tty62        vcsa3
+core                mqueue    tty10   tty37  tty63        vcsa4
+cpu                 net       tty11   tty38  tty7         vcsa5
+cpu_dma_latency     null      tty12   tty39  tty8         vcsa6
+cpu_wakeup_latency  nvram     tty13   tty4   tty9         vcsu
+cuse                port      tty14   tty40  ttyS0        vcsu1
+disk                ppp       tty15   tty41  ttyS1        vcsu2
+dm-0                ptmx      tty16   tty42  ttyS2        vcsu3
+dm-1                pts       tty17   tty43  ttyS3        vcsu4
+dma_heap            random    tty18   tty44  udmabuf      vcsu5
+dri                 rfkill    tty19   tty45  uhid         vcsu6
+fd                  rhel      tty2    tty46  uinput       vfio
+full                rtc       tty20   tty47  urandom      vga_arbiter
+fuse                rtc0      tty21   tty48  usbmon0      vhci
+hpet                sda       tty22   tty49  usbmon1      vhost-net
+hugepages           sda1      tty23   tty5   usbmon2      vhost-vsock
+hwrng               sda2      tty24   tty50  userfaultfd  vmci
+i2c-0               sda3      tty25   tty51  vboxguest    vsock
+initctl             sg0       tty26   tty52  vboxuser     zero
+input               sg1       tty27   tty53  vcs
+kmsg                shm       tty28   tty54  vcs1
+log                 snapshot  tty29   tty55  vcs2
+loop-control        snd       tty3    tty56  vcs3
+
+/./dev/block:
+11:0  253:0  253:1  8:0  8:1  8:2  8:3
+
+/./dev/bsg:
+0:0:0:0  1:0:0:0
+
+/./dev/bus:
+usb
+
+/./dev/bus/usb:
+001  002
+
+/./dev/bus/usb/001:
+001
+
+/./dev/bus/usb/002:
+001
+
+/./dev/char:
+10:119  10:231  13:32  189:128  250:0  4:20  4:34  4:48  4:61  7:128  7:67
+10:120  10:235  13:33  1:9      251:0  4:21  4:35  4:49  4:62  7:129  7:68
+10:121  10:236  13:63  202:0    4:0    4:22  4:36  4:5   4:63  7:130  7:69
+10:122  10:237  13:64  202:1    4:1    4:23  4:37  4:50  4:64  7:131  7:70
+10:123  10:242  13:65  203:0    4:10   4:24  4:38  4:51  4:65  7:132  89:0
+10:124  1:1     13:66  203:1    4:11   4:25  4:39  4:52  4:66  7:133
+10:125  1:11    13:67  21:0     4:12   4:26  4:4   4:53  4:67  7:134
+10:126  116:1   13:68  21:1     4:13   4:27  4:40  4:54  4:7   7:2
+10:127  116:2   13:69  226:0    4:14   4:28  4:41  4:55  4:8   7:3
+10:144  116:3   13:70  226:128  4:15   4:29  4:42  4:56  4:9   7:4
+10:183  116:33  1:4    244:0    4:16   4:3   4:43  4:57  5:0   7:5
+10:223  116:4   1:5    244:1    4:17   4:30  4:44  4:58  5:1   7:6
+10:227  116:5   1:7    244:2    4:18   4:31  4:45  4:59  5:2   7:64
+10:228  1:3     1:8    246:0    4:19   4:32  4:46  4:6   7:0   7:65
+10:229  13:0    189:0  246:1    4:2    4:33  4:47  4:60  7:1   7:66
+
+/./dev/cpu:
+0  1
+
+/./dev/cpu/0:
+cpuid  msr
+
+/./dev/cpu/1:
+cpuid  msr
+
+/./dev/disk:
+by-diskseq  by-id  by-label  by-partuuid  by-path  by-uuid
+
+/./dev/disk/by-diskseq:
+1  1-part1  1-part2  1-part3  3  4  5
+
+/./dev/disk/by-id:
+ata-VBOX_CD-ROM_VB0-01f003f6
+ata-VBOX_HARDDISK_VB8bc92616-d2590f0c
+ata-VBOX_HARDDISK_VB8bc92616-d2590f0c-part1
+ata-VBOX_HARDDISK_VB8bc92616-d2590f0c-part2
+ata-VBOX_HARDDISK_VB8bc92616-d2590f0c-part3
+dm-name-rhel-root
+dm-name-rhel-swap
+dm-uuid-LVM-3jHdunmIXsnPQ76rQv0AWE8iKUwtecrG3nACMDOaqQM3MJ2FxYrDCsha5eIWTNf5
+dm-uuid-LVM-3jHdunmIXsnPQ76rQv0AWE8iKUwtecrGohk9hIrpD6zC6qRSXQmmbj1ypo5BJfMy
+lvm-pv-uuid-rIRFeI-K8KE-sJog-RF9z-G0SJ-jWSc-fsucKq
+
+/./dev/disk/by-label:
+VBox_GAs_7.2.22
+
+/./dev/disk/by-partuuid:
+be847cc2-b8cb-412a-944b-2632be443c5a  f0acfaf8-77a9-49ae-8124-a1051a2b2e58
+dd8d6e9a-dcc4-4a4c-ab64-e16efc6c115c
+
+/./dev/disk/by-path:
+pci-0000:00:01.1-ata-1          pci-0000:00:0d.0-ata-1.0-part2
+pci-0000:00:01.1-ata-1.0        pci-0000:00:0d.0-ata-1.0-part3
+pci-0000:00:0d.0-ata-1          pci-0000:00:0d.0-ata-1-part1
+pci-0000:00:0d.0-ata-1.0        pci-0000:00:0d.0-ata-1-part2
+pci-0000:00:0d.0-ata-1.0-part   pci-0000:00:0d.0-ata-1-part3
+pci-0000:00:0d.0-ata-1.0-part1
+
+'/./dev/disk/by-path/pci-0000:00:0d.0-ata-1.0-part':
+by-partnum  by-partuuid  by-uuid
+
+'/./dev/disk/by-path/pci-0000:00:0d.0-ata-1.0-part/by-partnum':
+1  2  3
+
+'/./dev/disk/by-path/pci-0000:00:0d.0-ata-1.0-part/by-partuuid':
+be847cc2-b8cb-412a-944b-2632be443c5a  f0acfaf8-77a9-49ae-8124-a1051a2b2e58
+dd8d6e9a-dcc4-4a4c-ab64-e16efc6c115c
+
+'/./dev/disk/by-path/pci-0000:00:0d.0-ata-1.0-part/by-uuid':
+d3e80e48-b3b4-4b82-9782-63aef5caee60
+
+/./dev/disk/by-uuid:
+2026-10-19-19-06-42-17                aa3a0e71-7b08-4c9f-8a64-7ae1e6aed79f
+2e12b107-da5d-40bc-ab95-250fe2c44be7  d3e80e48-b3b4-4b82-9782-63aef5caee60
+
+/./dev/dma_heap:
+system
+
+/./dev/dri:
+by-path  card0  renderD128
+
+/./dev/dri/by-path:
+pci-0000:00:02.0-card  pci-0000:00:02.0-render
+
+/./dev/hugepages:
+
+/./dev/input:
+by-path  event1  event3  event5  js0   mouse0
+event0   event2  event4  event6  mice  mouse1
+
+/./dev/input/by-path:
+pci-0000:00:04.0-event-mouse        platform-i8042-serio-1-mouse
+pci-0000:00:04.0-mouse              platform-LNXPWRBN:00-event
+platform-i8042-serio-0-event-kbd    platform-LNXSLPBN:00-event
+platform-i8042-serio-1-event-mouse  platform-pcspkr-event-spkr
+
+/./dev/mapper:
+control  rhel-root  rhel-swap
+
+/./dev/mqueue:
+
+/./dev/net:
+tun
+
+/./dev/pts:
+0  1  ptmx
+
+/./dev/rhel:
+root  swap
+
+/./dev/shm:
+libpod_rootless_lock_1000
+
+/./dev/snd:
+by-path  controlC0  pcmC0D0c  pcmC0D0p  pcmC0D1c  seq  timer
+
+/./dev/snd/by-path:
+pci-0000:00:05.0
+
+/./dev/vfio:
+vfio
+
+/./etc:
+adjtime                  makedumpfile.conf.sample
+aliases                  man_db.conf
+alsa                     mcelog
+alternatives             microcode_ctl
+anacrontab               mime.types
+asound.conf              mke2fs.conf
+at.deny                  modprobe.d
+audit                    modules-load.d
+authselect               motd
+avahi                    motd.d
+bash_completion.d        mtab
+bashrc                   multipath
+bindresvport.blacklist   nanorc
+binfmt.d                 netconfig
+bluetooth                NetworkManager
+brlapi.key               networks
+brltty                   nftables
+brltty.conf              nsswitch.conf
+chromium                 nvme
+chrony.conf              openldap
+cifs-utils               opt
+cockpit                  os-release
+colord                   ostree
+containers               PackageKit
+credstore                pam.d
+credstore.encrypted      paperspecs
+cron.d                   passwd
+cron.daily               passwd-
+cron.deny                pbm2ppa.conf
+cron.hourly              pkcs11
+cron.monthly             pkgconfig
+crontab                  pki
+cron.weekly              plymouth
+crypto-policies          pm
+crypttab                 pnm2ppa.conf
+csh.cshrc                polkit-1
+csh.login                popt.d
+cups                     printcap
+cupshelpers              profile
+dbus-1                   profile.d
+dconf                    protocols
+debuginfod               pulse
+default                  qemu-ga
+depmod.d                 ras
+dhcp                     rc.d
+DIR_COLORS               rc.local
+DIR_COLORS.lightbgcolor  reader.conf.d
+dnf                      redhat-release
+dnsmasq.conf             request-key.conf
+dnsmasq.d                request-key.d
+dracut.conf              resolv.conf
+dracut.conf.d            rhc
+egl                      rhsm
+enscript.cfg             rpc
+environment              rpm
+ethertypes               rsyncd.conf
+exports                  rsyslog.conf
+favicon.png              rsyslog.d
+filesystems              rwtab.d
+firefox                  samba
+firewalld                sane.d
+flatpak                  sasl2
+fonts                    security
+foomatic                 selinux
+fprintd.conf             services
+fstab                    sestatus.conf
+fuse.conf                setroubleshoot
+fwupd                    sgml
+gcrypt                   shadow
+gdm                      shadow-
+geoclue                  shells
+glvnd                    skel
+gnome-remote-desktop     smartmontools
+gnupg                    sos
+GREP_COLORS              speech-dispatcher
+groff                    ssh
+group                    ssl
+group-                   sssd
+grub2.cfg                statetab.d
+grub.d                   subgid
+gshadow                  subgid-
+gshadow-                 subuid
+gss                      subuid-
+host.conf                sudo.conf
+hostname                 sudoers
+hosts                    sudoers.d
+hp                       sudo-ldap.conf
+inittab                  swid
+inputrc                  sysconfig
+insights-client          sysctl.conf
+ipp-usb                  sysctl.d
+iproute2                 systemd
+iscsi                    system-release
+issue                    system-release-cpe
+issue.d                  terminfo
+issue.net                tmpfiles.d
+kdump                    tpm2-tss
+kdump.conf               trusted-key.key
+kernel                   tuned
+keys                     udev
+keyutils                 udisks2
+krb5.conf                updatedb.conf
+krb5.conf.d              UPower
+ld.so.cache              vconsole.conf
+ld.so.conf               vimrc
+ld.so.conf.d             virc
+libaudit.conf            vmware-tools
+libblockdev              vulkan
+libibverbs.d             wgetrc
+libnl                    wireplumber
+libssh                   wpa_supplicant
+locale.conf              X11
+localtime                xattr.conf
+login.defs               xdg
+logrotate.conf           xml
+logrotate.d              yggdrasil
+lsm                      yggdrasil-worker-package-manager
+lvm                      yum
+machine-id               yum.conf
+magic                    yum.repos.d
+mailcap
+
+/./etc/alsa:
+alsactl.conf  conf.d  state-daemon.conf
+
+/./etc/alsa/conf.d:
+50-pipewire.conf  99-pipewire-default.conf
+
+/./etc/alternatives:
+apropos                ip6tables-restore     print-lp
+apropos.1.gz           ip6tables-save        print-lpc
+arptables              iptables              print-lpcman
+arptables-helper       iptables-restore      print-lpman
+arptables-man          iptables-save         print-lpq
+arptables-restore      ld                    print-lpqman
+arptables-restore-man  libnssckbi.so.x86_64  print-lprm
+arptables-save         man                   print-lprman
+arptables-save-man     man.1.gz              print-lprmman
+cifs-idmap-plugin      man.7.gz              print-lpstat
+ebtables               nc                    print-lpstatman
+ebtables-man           nc-man                soelim
+ebtables-restore       print                 soelim.1.gz
+ebtables-save          print-cancel          whatis
+ip6tables              print-cancelman       whatis.1.gz
+ls: cannot open directory '/./etc/audit': Permission denied
+
+/./etc/authselect:
+authselect.conf  dconf-locks       password-auth   switchable-auth
+custom           fingerprint-auth  postlogin       system-auth
+dconf-db         nsswitch.conf     smartcard-auth
+
+/./etc/authselect/custom:
+
+/./etc/avahi:
+avahi-daemon.conf  etc  hosts  services
+
+/./etc/avahi/etc:
+
+/./etc/avahi/services:
+
+/./etc/bash_completion.d:
+authselect-completion.sh  bpftool  _python-argcomplete
+
+/./etc/binfmt.d:
+
+/./etc/bluetooth:
+input.conf  main.conf  network.conf
+
+/./etc/brltty:
+Attributes  Contraction  Input  Keyboard  Text
+
+/./etc/brltty/Attributes:
+invleft_right.atb  left_right.atb  upper_lower.atb
+
+/./etc/brltty/Contraction:
+af.ctb         en.ctb         id.ctb             mg.ctb      sw.ctb
+am.ctb         en-ueb-g1.ctb  ipa.ctb            mun.ctb     th.ctb
+countries.cti  en-ueb-g2.ctb  ja.ctb             nabcc.cti   zh-tw.ctb
+de-1998.ctb    en_US.ctb      ko.ctb             nl.ctb      zh_TW.ctb
+de-2015.ctb    en-us-g2.ctb   ko-g0.ctb          none.ctb    zh-tw.cti
+de.ctb         es.ctb         ko-g1.ctb          ny.ctb      zu.ctb
+de-g0.ctb      fr.ctb         ko-g2.ctb          pt.ctb
+de-g1.ctb      fr-g1.ctb      latex-access.ctb   ru.ctb
+de-g2.ctb      fr-g2.ctb      letters-latin.cti  si.ctb
+de-wort.cti    ha.ctb         lt.ctb             spaces.cti
+
+/./etc/brltty/Input:
+al                  bm          dp  ht  md        np          ts
+android-chords.kti  bn          ec  hw  menu.kti  pg          tt
+at                  bp          eu  ic  mm        pm          vd
+ba                  cb          fa  ir  mn        sk          vo
+bd                  ce          fs  lb  mt        speech.kti  vr
+bg                  chords.kti  hd  lt  nav.kti   tn          vs
+bl                  cn          hm  mb  no        toggle.kti  xw
+
+/./etc/brltty/Input/al:
+abt_basic.kti  bc680.ktb        el.ktb          sat_speech.kti
+abt_extra.kti  bc-etouch.kti    sat_common.kti  sat_tumblers.kti
+abt_large.ktb  bc.kti           sat_large.ktb   voyager.ktb
+abt_small.ktb  bc-smartpad.kti  sat_nav.kti
+bc640.ktb      bc-thumb.kti     sat_small.ktb
+
+/./etc/brltty/Input/at:
+all.ktb
+
+/./etc/brltty/Input/ba:
+all.txt
+
+/./etc/brltty/Input/bd:
+all.txt
+
+/./etc/brltty/Input/bg:
+all.ktb
+
+/./etc/brltty/Input/bl:
+18.txt  40_m20_m40.txt
+
+/./etc/brltty/Input/bm:
+b2g.ktb       display6.kti    joystick.kti    rb.ktb        v80.ktb
+b9b10.kti     display7.kti    keyboard.kti    routing6.kti  vertical.kti
+b9b11b10.kti  dm80p.ktb       navpad.kti      routing7.kti  vk.ktb
+command.kti   emulate6.kti    NLS_Zoomax.ktb  routing.kti   wheels.kti
+connect.ktb   front10.kti     orbit.ktb       status.kti
+conny.ktb     front6.kti      pro.ktb         sv.ktb
+d6.kti        horizontal.kti  pronto.ktb      ultra.ktb
+default.ktb   inka.ktb        pv.ktb          v40.ktb
+
+/./etc/brltty/Input/bn:
+all.ktb  input.kti
+
+/./etc/brltty/Input/bp:
+all.kti
+
+/./etc/brltty/Input/cb:
+all.ktb
+
+/./etc/brltty/Input/ce:
+all.ktb  novem.ktb
+
+/./etc/brltty/Input/cn:
+all.ktb
+
+/./etc/brltty/Input/dp:
+all.ktb       keyboard.kti    panfn4.ktb   routing.kti
+function.kti  navigation.kti  panning.kti  scroll.kti
+
+/./etc/brltty/Input/ec:
+all.txt  spanish.txt
+
+/./etc/brltty/Input/eu:
+all.txt      common.kti       esys_small.ktb  joysticks.kti  sw34.kti
+braille.kti  esys_large.ktb   esytime.ktb     routing.kti    sw56.kti
+clio.ktb     esys_medium.ktb  iris.ktb        sw12.kti
+
+/./etc/brltty/Input/fa:
+all.ktb
+
+/./etc/brltty/Input/fs:
+bumpers.kti  focus14.ktb  focus40.ktb  focus.kti     pacmate.ktb  speech.kti
+common.kti   focus1.ktb   focus80.ktb  keyboard.kti  rockers.kti
+
+/./etc/brltty/Input/hd:
+mbl.ktb  pfl.ktb
+
+/./etc/brltty/Input/hm:
+beetle.ktb   contexts.kti  f18.kti    letters.kti  qwerty.ktb  scroll.ktb
+braille.kti  edge.ktb      fnkey.kti  pan.ktb      qwerty.kti  scroll.kti
+common.kti   f14.kti       left.kti   pan.kti      right.kti   sync.ktb
+
+/./etc/brltty/Input/ht:
+ab.ktb    alo.ktb   bkwm.ktb  bs.kti    input.kti     mdlr.ktb  rockers.kti
+ab.kti    as40.ktb  brln.ktb  cb40.ktb  joystick.kti  me64.ktb  wave.ktb
+ab_s.ktb  bb.ktb    bs40.ktb  dots.kti  keypad.kti    me88.ktb
+ac4.ktb   bbp.ktb   bs80.ktb  easy.ktb  mc88.ktb      me.kti
+
+/./etc/brltty/Input/hw:
+B80.ktb    BI40.ktb     command.kti   one.ktb           touch.ktb
+BI14.ktb   BI40X.ktb    joystick.kti  routing.kti
+BI20X.ktb  braille.kti  M40.ktb       thumb.kti
+BI32.ktb   C20.ktb      NLS.ktb       thumb_legacy.kti
+
+/./etc/brltty/Input/ic:
+bb.ktb  chords.kti  common.kti  nvda.ktb  route.kti  toggle.kti
+
+/./etc/brltty/Input/ir:
+all.kti  brl.ktb  pc.ktb
+
+/./etc/brltty/Input/lb:
+all.txt
+
+/./etc/brltty/Input/lt:
+all.txt
+
+/./etc/brltty/Input/mb:
+all.txt
+
+/./etc/brltty/Input/md:
+common.kti   fkeys.kti  fk_s.ktb  keyboard.kti
+default.ktb  fk.ktb     kbd.ktb   status.kti
+
+/./etc/brltty/Input/mm:
+common.kti  pocket.ktb  smart.ktb
+
+/./etc/brltty/Input/mn:
+all.txt
+
+/./etc/brltty/Input/mt:
+bd1_3.ktb  bd1_3s.ktb  bd1_6.kti   bd2.ktb
+bd1_3.kti  bd1_6.ktb   bd1_6s.ktb  status.kti
+
+/./etc/brltty/Input/no:
+all.txt
+
+/./etc/brltty/Input/np:
+all.ktb
+
+/./etc/brltty/Input/pg:
+all.ktb
+
+/./etc/brltty/Input/pm:
+2d_l.ktb      el2d_80s.ktb  el80_ii.ktb    front9.kti    status20.kti
+2d_s.ktb      el40c.ktb     el_80.ktb      ib_80.ktb     status22.kti
+bar.kti       el_40_p.ktb   el80s.ktb      keyboard.kti  status2.kti
+c_486.ktb     el40s.ktb     elba_20.ktb    keys.kti      status4.kti
+c.ktb         el60c.ktb     elba_32.ktb    live.ktb      switches.kti
+el_2d_40.ktb  el66s.ktb     elb_tr_20.ktb  routing.kti   trio.ktb
+el_2d_66.ktb  el70s.ktb     elb_tr_32.ktb  status0.kti
+el_2d_80.ktb  el80c.ktb     front13.kti    status13.kti
+
+/./etc/brltty/Input/sk:
+bdp.ktb  ntk.ktb
+
+/./etc/brltty/Input/tn:
+all.txt
+
+/./etc/brltty/Input/ts:
+nav20.ktb  nav.kti        pb40.ktb  pb.kti        routing.kti
+nav40.ktb  nav_large.kti  pb65.ktb  pb_large.kti
+nav80.ktb  nav_small.kti  pb80.ktb  pb_small.kti
+
+/./etc/brltty/Input/tt:
+all.txt
+
+/./etc/brltty/Input/vd:
+all.txt
+
+/./etc/brltty/Input/vo:
+all.ktb  all.kti  bp.ktb
+
+/./etc/brltty/Input/vr:
+all.txt
+
+/./etc/brltty/Input/vs:
+all.txt
+
+/./etc/brltty/Input/xw:
+all.txt
+
+/./etc/brltty/Keyboard:
+braille.ktb  desktop.ktb  keypad.ktb  kp_speak.kti  sun_type6.ktb
+braille.kti  desktop.kti  kp_say.kti  laptop.ktb
+
+/./etc/brltty/Text:
+alias.tti        en.ttb        ltr-alias.tti     oriya.tti
+ar.ttb           en_US.ttb     ltr-cyrillic.tti  or.ttb
+ascii-basic.tti  eo.ttb        ltr-dot8.tti      pa.ttb
+as.ttb           es.ttb        ltr-latin.tti     pi.ttb
+awa.ttb          et.ttb        ltr-tibetan.tti   pl.ttb
+bengali.tti      fi.ttb        lt.ttb            pt.ttb
+bg.ttb           fr-2007.ttb   lv.ttb            punc-alternate.tti
+bh.ttb           fr_CA.ttb     malayalam.tti     punc-basic.tti
+blocks.tti       fr-cbifs.ttb  mg.ttb            punc-tibetan.tti
+bn.ttb           fr_FR.ttb     mi.ttb            ro.ttb
+bo.ttb           fr.ttb        ml.ttb            ru.ttb
+boxes.tti        fr-vs.ttb     mni.ttb           sa.ttb
+bra.ttb          ga.ttb        mr.ttb            sat.ttb
+brf.ttb          gd.ttb        mt.ttb            sd.ttb
+common.tti       gon.ttb       mun.ttb           se.ttb
+cs.ttb           greek.tti     mwr.ttb           sk.ttb
+ctl-latin.tti    gujarati.tti  ne.ttb            sl.ttb
+cy.ttb           gurmukhi.tti  new.ttb           sv-1989.ttb
+da-1252.ttb      gu.ttb        nl_BE.ttb         sv-1996.ttb
+da-lt.ttb        he.ttb        nl_NL.ttb         sv.ttb
+da.ttb           hi.ttb        nl.ttb            sw.ttb
+de-chess.tti     hr.ttb        no-generic.ttb    tamil.tti
+de.ttb           hu.ttb        no-oup.ttb        ta.ttb
+devanagari.tti   hy.ttb        no.ttb            telugu.tti
+dra.ttb          is.ttb        num-alias.tti     te.ttb
+el.ttb           it.ttb        num-dot6.tti      tr.ttb
+en_CA.ttb        kannada.tti   num-dot8.tti      uk.ttb
+en-chess.tti     kha.ttb       num-french.tti    vi.ttb
+en_GB.ttb        kn.ttb        num-nemd8.tti     win-1252.tti
+en-na-ascii.tti  kok.ttb       num-nemeth.tti
+en-nabcc.ttb     kru.ttb       nwc.ttb
+
+/./etc/chromium:
+native-messaging-hosts
+
+/./etc/chromium/native-messaging-hosts:
+org.gnome.browser_connector.json  org.gnome.chrome_gnome_shell.json
+
+/./etc/cifs-utils:
+idmap-plugin
+
+/./etc/cockpit:
+disallowed-users  machines.d  ws-certs.d
+
+/./etc/cockpit/machines.d:
+
+/./etc/cockpit/ws-certs.d:
+
+/./etc/colord:
+
+/./etc/containers:
+certs.d  networks  oci  registries.conf.d  registries.d  systemd
+
+/./etc/containers/certs.d:
+
+/./etc/containers/networks:
+
+/./etc/containers/oci:
+hooks.d
+
+/./etc/containers/oci/hooks.d:
+
+/./etc/containers/registries.conf.d:
+
+/./etc/containers/registries.d:
+
+/./etc/containers/systemd:
+ls: cannot open directory '/./etc/credstore': Permission denied
+ls: cannot open directory '/./etc/credstore.encrypted': Permission denied
+
+/./etc/cron.d:
+0hourly
+
+/./etc/cron.daily:
+
+/./etc/cron.hourly:
+0anacron
+
+/./etc/cron.monthly:
+
+/./etc/cron.weekly:
+
+/./etc/crypto-policies:
+back-ends  config  local.d  policies  state
+
+/./etc/crypto-policies/back-ends:
+bind.config    libreswan.config  opensshserver.config  sequoia.config
+gnutls.config  libssh.config     opensslcnf.config
+java.config    nss.config        openssl_fips.config
+krb5.config    openssh.config    rpm-sequoia.config
+
+/./etc/crypto-policies/local.d:
+
+/./etc/crypto-policies/policies:
+modules
+
+/./etc/crypto-policies/policies/modules:
+
+/./etc/crypto-policies/state:
+current  CURRENT.pol
+
+/./etc/cups:
+classes.conf               cupsd.conf.default       snmp.conf
+client.conf                cups-files.conf          snmp.conf.default
+cups-browsed.conf          cups-files.conf.default  ssl
+cups-browsed.conf.rpmnew   lpoptions                subscriptions.conf
+cups-browsed.conf.rpmsave  ppd                      subscriptions.conf.O
+cupsd.conf                 printers.conf
+
+/./etc/cups/ppd:
+ls: cannot open directory '/./etc/cups/ssl': Permission denied
+
+/./etc/cupshelpers:
+preferreddrivers.xml
+
+/./etc/dbus-1:
+session.conf  session.d  system.conf  system.d
+
+/./etc/dbus-1/session.d:
+
+/./etc/dbus-1/system.d:
+com.redhat.NewPrinterNotification.conf
+com.redhat.PrinterDriversInstaller.conf
+com.redhat.RHSM1.conf
+com.redhat.RHSM1.Facts.conf
+cups.conf
+dnsmasq.conf
+gdm.conf
+org.fedoraproject.Setroubleshootd.conf
+org.fedoraproject.SetroubleshootFixit.conf
+org.fedoraproject.SetroubleshootPrivileged.conf
+org.freedesktop.ModemManager1.conf
+org.freedesktop.realmd.conf
+org.freedesktop.RealtimeKit1.conf
+org.selinux.conf
+wpa_supplicant.conf
+
+/./etc/dconf:
+db  profile
+
+/./etc/dconf/db:
+distro  distro.d  gdm  gdm.d  ibus  ibus.d  local  local.d  site  site.d
+
+/./etc/dconf/db/distro.d:
+20-authselect  locks
+
+/./etc/dconf/db/distro.d/locks:
+20-authselect
+
+/./etc/dconf/db/gdm.d:
+locks
+
+/./etc/dconf/db/gdm.d/locks:
+
+/./etc/dconf/db/ibus.d:
+00-upstream-settings
+
+/./etc/dconf/db/local.d:
+locks
+
+/./etc/dconf/db/local.d/locks:
+
+/./etc/dconf/db/site.d:
+locks
+
+/./etc/dconf/db/site.d/locks:
+
+/./etc/dconf/profile:
+ibus  user
+
+/./etc/debuginfod:
+elfutils.certpath
+
+/./etc/default:
+grub  useradd
+
+/./etc/depmod.d:
+dist.conf  vboxvideo-upstream.conf
+
+/./etc/dhcp:
+dhclient.d
+
+/./etc/dhcp/dhclient.d:
+chrony.sh
+
+/./etc/dnf:
+aliases.d  modules.d           plugins      usr-drift-protected-paths.d
+dnf.conf   modules.defaults.d  protected.d  vars
+
+/./etc/dnf/aliases.d:
+
+/./etc/dnf/modules.d:
+
+/./etc/dnf/modules.defaults.d:
+
+/./etc/dnf/plugins:
+copr.conf  debuginfo-install.conf  product-id.conf
+copr.d     kpatch.conf             subscription-manager.conf
+
+/./etc/dnf/plugins/copr.d:
+
+/./etc/dnf/protected.d:
+grub2-pc.conf             selinux-policy-targeted.conf  systemd.conf
+grub2-tools-minimal.conf  setup.conf                    yum.conf
+redhat-release.conf       sudo.conf
+
+/./etc/dnf/usr-drift-protected-paths.d:
+
+/./etc/dnf/vars:
+
+/./etc/dnsmasq.d:
+
+/./etc/dracut.conf.d:
+
+/./etc/egl:
+egl_external_platform.d
+
+/./etc/egl/egl_external_platform.d:
+
+/./etc/firefox:
+pref
+
+/./etc/firefox/pref:
+ls: cannot open directory '/./etc/firewalld': Permission denied
+
+/./etc/flatpak:
+installations.d  preinstall.d  remotes.d
+
+/./etc/flatpak/installations.d:
+
+/./etc/flatpak/preinstall.d:
+
+/./etc/flatpak/remotes.d:
+rhel.flatpakrepo
+
+/./etc/fonts:
+conf.d  fonts.conf
+
+/./etc/fonts/conf.d:
+10-hinting-slight.conf
+10-scale-bitmap-fonts.conf
+10-yes-antialias.conf
+11-lcdfilter-default.conf
+20-unhint-small-dejavu-sans.conf
+20-unhint-small-dejavu-sans-mono.conf
+20-unhint-small-dejavu-serif.conf
+20-unhint-small-vera.conf
+25-no-bitmap-fedora.conf
+25-unhint-nonlatin.conf
+30-metric-aliases.conf
+40-nonlatin.conf
+45-generic.conf
+45-latin.conf
+48-spacing.conf
+49-sansserif.conf
+50-user.conf
+51-local.conf
+55-0-paktype-naskh-basic-fonts.conf
+55-vazirmatn-fonts.conf
+56-google-noto-naskh-arabic-vf.conf
+56-google-noto-sans-arabic-vf.conf
+56-google-noto-sans-mono-vf.conf
+56-google-noto-sans-vf.conf
+56-google-noto-serif-vf.conf
+57-dejavu-sans-fonts.conf
+57-dejavu-sans-mono-fonts.conf
+57-dejavu-serif-fonts.conf
+58-google-noto-sans-meetei-mayek-vf.conf
+58-google-noto-sans-ol-chiki-vf.conf
+58-google-noto-sans-symbols-2.conf
+58-google-noto-sans-symbols-vf.conf
+58-pt-sans-fonts.conf
+59-liberation-mono.conf
+60-generic.conf
+60-latin.conf
+61-urw-bookman.conf
+61-urw-c059.conf
+61-urw-d050000l.conf
+61-urw-fallback-backwards.conf
+61-urw-gothic.conf
+61-urw-nimbus-mono-ps.conf
+61-urw-nimbus-roman.conf
+61-urw-nimbus-sans.conf
+61-urw-p052.conf
+61-urw-standard-symbols-ps.conf
+61-urw-z003.conf
+62-google-noto-sans-math.conf
+64-redhat-display-vf.conf
+64-redhat-mono-vf.conf
+64-redhat-text-vf.conf
+65-0-google-noto-sans-armenian-vf.conf
+65-0-google-noto-sans-bengali-vf.conf
+65-0-google-noto-sans-canadian-aboriginal-vf.conf
+65-0-google-noto-sans-cherokee-vf.conf
+65-0-google-noto-sans-cjk-vf-fonts.conf
+65-0-google-noto-sans-devanagari-vf.conf
+65-0-google-noto-sans-ethiopic-vf.conf
+65-0-google-noto-sans-georgian-vf.conf
+65-0-google-noto-sans-gujarati-vf.conf
+65-0-google-noto-sans-gurmukhi-vf.conf
+65-0-google-noto-sans-hebrew-vf.conf
+65-0-google-noto-sans-kannada-vf.conf
+65-0-google-noto-sans-khmer-vf.conf
+65-0-google-noto-sans-lao-vf.conf
+65-0-google-noto-sans-mono-cjk-vf-fonts.conf
+65-0-google-noto-sans-oriya-vf.conf
+65-0-google-noto-sans-sinhala-vf.conf
+65-0-google-noto-sans-tamil-vf.conf
+65-0-google-noto-sans-telugu-vf.conf
+65-0-google-noto-sans-thaana-vf.conf
+65-0-google-noto-sans-thai-vf.conf
+65-0-google-noto-serif-armenian-vf.conf
+65-0-google-noto-serif-bengali-vf.conf
+65-0-google-noto-serif-cjk-vf-fonts.conf
+65-0-google-noto-serif-devanagari-vf.conf
+65-0-google-noto-serif-ethiopic-vf.conf
+65-0-google-noto-serif-georgian-vf.conf
+65-0-google-noto-serif-gujarati-vf.conf
+65-0-google-noto-serif-gurmukhi-vf.conf
+65-0-google-noto-serif-kannada-vf.conf
+65-0-google-noto-serif-khmer-vf.conf
+65-0-google-noto-serif-lao-vf.conf
+65-0-google-noto-serif-oriya-vf.conf
+65-0-google-noto-serif-sinhala-vf.conf
+65-0-google-noto-serif-tamil-vf.conf
+65-0-google-noto-serif-telugu-vf.conf
+65-0-google-noto-serif-thai-vf.conf
+65-0-jomolhari-fonts.conf
+65-0-madan-fonts.conf
+65-0-rit-rachana-fonts.conf
+65-fonts-persian.conf
+65-google-noto-sans-cjk-vf-fonts.conf
+65-google-noto-sans-mono-cjk-vf-fonts.conf
+65-google-noto-serif-cjk-vf-fonts.conf
+65-meera-new-fonts.conf
+65-sil-padauk-fonts.conf
+65-stix-fonts.conf
+66-google-droid-sans-fonts.conf
+66-google-noto-serif-hebrew-vf.conf
+69-google-droid-arabic-kufi-fonts.conf
+69-google-droid-sans-armenian-fonts.conf
+69-google-droid-sans-devanagari-fonts.conf
+69-google-droid-sans-ethiopic-fonts.conf
+69-google-droid-sans-fallback-fonts.conf
+69-google-droid-sans-georgian-fonts.conf
+69-google-droid-sans-hebrew-fonts.conf
+69-google-droid-sans-japanese-fonts.conf
+69-google-droid-sans-tamil-fonts.conf
+69-google-droid-sans-thai-fonts.conf
+69-nonlatin.conf
+69-unifont.conf
+80-delicious.conf
+90-synthetic.conf
+README
+
+/./etc/foomatic:
+defaultspooler  hashes.d
+
+/./etc/foomatic/hashes.d:
+hashes.new
+
+/./etc/fwupd:
+bios-settings.d  fwupd.conf  remotes.d
+
+/./etc/fwupd/bios-settings.d:
+README.md
+
+/./etc/fwupd/remotes.d:
+lvfs.conf  lvfs-embargo.conf  lvfs-testing.conf  vendor-directory.conf
+
+/./etc/gcrypt:
+
+/./etc/gdm:
+custom.conf  Init  PostLogin  PostSession  PreSession
+
+/./etc/gdm/Init:
+Default
+
+/./etc/gdm/PostLogin:
+Default.sample
+
+/./etc/gdm/PostSession:
+Default
+
+/./etc/gdm/PreSession:
+Default
+
+/./etc/geoclue:
+conf.d  geoclue.conf
+
+/./etc/geoclue/conf.d:
+
+/./etc/glvnd:
+egl_vendor.d
+
+/./etc/glvnd/egl_vendor.d:
+
+/./etc/gnome-remote-desktop:
+
+/./etc/gnupg:
+
+/./etc/groff:
+site-font  site-tmac
+
+/./etc/groff/site-font:
+
+/./etc/groff/site-tmac:
+man.local  mdoc.local
+ls: cannot open directory '/./etc/grub.d': Permission denied
+
+/./etc/gss:
+mech.d
+
+/./etc/gss/mech.d:
+
+/./etc/hp:
+hplip.conf
+
+/./etc/insights-client:
+cert-api.access.redhat.com.pem  insights-client.motd
+insights-client.conf            machine-id
+
+/./etc/ipp-usb:
+ipp-usb.conf  quirks
+
+/./etc/ipp-usb/quirks:
+
+/./etc/iproute2:
+README
+
+/./etc/iscsi:
+iscsid.conf
+
+/./etc/issue.d:
+cockpit.issue
+
+/./etc/kdump:
+post.d  pre.d
+
+/./etc/kdump/post.d:
+
+/./etc/kdump/pre.d:
+
+/./etc/kernel:
+cmdline  install.d  postinst.d  prerm.d
+
+/./etc/kernel/install.d:
+
+/./etc/kernel/postinst.d:
+vboxadd
+
+/./etc/kernel/prerm.d:
+vboxadd
+
+/./etc/keys:
+ima
+
+/./etc/keys/ima:
+centosimarelease-10.der  redhatimarelease-10.der
+
+/./etc/keyutils:
+
+/./etc/krb5.conf.d:
+crypto-policies  enable_sssd_conf_dir  kcm_default_ccache
+
+/./etc/ld.so.conf.d:
+pipewire-jack-x86_64.conf
+
+/./etc/libblockdev:
+3
+
+/./etc/libblockdev/3:
+conf.d
+
+/./etc/libblockdev/3/conf.d:
+00-default.cfg
+
+/./etc/libibverbs.d:
+bnxt_re.driver    hns.driver         mlx4.driver    rxe.driver
+cxgb4.driver      ionic.driver       mlx5.driver    siw.driver
+efa.driver        ipathverbs.driver  mthca.driver   vmw_pvrdma.driver
+erdma.driver      irdma.driver       ocrdma.driver
+hfi1verbs.driver  mana.driver        qedr.driver
+
+/./etc/libnl:
+classid  pktloc
+
+/./etc/libssh:
+libssh_client.config  libssh_server.config
+
+/./etc/logrotate.d:
+bootlog  dnf              iscsiuiolog  rhc      sssd                  wtmp
+btmp     firewalld        kvm_stat     rsyslog  subscription-manager
+chrony   insights-client  psacct       samba    wpa_supplicant
+
+/./etc/lsm:
+lsmd.conf  pluginconf.d
+
+/./etc/lsm/pluginconf.d:
+sim.conf
+
+/./etc/lvm:
+archive  backup  cache  devices  lvm.conf  lvmlocal.conf  profile
+ls: cannot open directory '/./etc/lvm/archive': Permission denied
+ls: cannot open directory '/./etc/lvm/backup': Permission denied
+ls: cannot open directory '/./etc/lvm/cache': Permission denied
+ls: cannot open directory '/./etc/lvm/devices': Permission denied
+
+/./etc/lvm/profile:
+cache-mq.profile                  metadata_profile_template.profile
+cache-smq.profile                 thin-generic.profile
+command_profile_template.profile  thin-performance.profile
+lvmdbusd.profile                  vdo-small.profile
+
+/./etc/mcelog:
+mcelog.conf  triggers
+
+/./etc/mcelog/triggers:
+cache-error-trigger  page-error-trigger
+dimm-error-trigger   socket-memory-error-trigger
+
+/./etc/microcode_ctl:
+ucode_with_caveats
+
+/./etc/microcode_ctl/ucode_with_caveats:
+
+/./etc/modprobe.d:
+firewalld-sysctls.conf       l2tp_ppp-blacklist.conf
+l2tp_eth-blacklist.conf      sctp-blacklist.conf
+l2tp_ip6-blacklist.conf      sctp_diag-blacklist.conf
+l2tp_ip-blacklist.conf       tipc_diag-blacklist.conf
+l2tp_netlink-blacklist.conf  tuned.conf
+
+/./etc/modules-load.d:
+
+/./etc/motd.d:
+cockpit
+
+/./etc/multipath:
+bindings
+
+/./etc/NetworkManager:
+conf.d        dnsmasq.d         NetworkManager.conf
+dispatcher.d  dnsmasq-shared.d  system-connections
+
+/./etc/NetworkManager/conf.d:
+
+/./etc/NetworkManager/dispatcher.d:
+no-wait.d  pre-down.d  pre-up.d
+
+/./etc/NetworkManager/dispatcher.d/no-wait.d:
+
+/./etc/NetworkManager/dispatcher.d/pre-down.d:
+
+/./etc/NetworkManager/dispatcher.d/pre-up.d:
+
+/./etc/NetworkManager/dnsmasq.d:
+
+/./etc/NetworkManager/dnsmasq-shared.d:
+
+/./etc/NetworkManager/system-connections:
+enp0s3.nmconnection
+ls: cannot open directory '/./etc/nftables': Permission denied
+
+/./etc/nvme:
+discovery.conf  hostid  hostnqn
+
+/./etc/openldap:
+certs  ldap.conf
+
+/./etc/openldap/certs:
+
+/./etc/opt:
+chrome
+
+/./etc/opt/chrome:
+native-messaging-hosts
+
+/./etc/opt/chrome/native-messaging-hosts:
+org.gnome.browser_connector.json  org.gnome.chrome_gnome_shell.json
+
+/./etc/ostree:
+remotes.d
+
+/./etc/ostree/remotes.d:
+
+/./etc/PackageKit:
+CommandNotFound.conf  PackageKit.conf  Vendor.conf
+
+/./etc/pam.d:
+atd                            other
+chfn                           passwd
+chsh                           password-auth
+cockpit                        postlogin
+config-util                    remote
+crond                          runuser
+cups                           runuser-l
+fingerprint-auth               smartcard-auth
+gdm-autologin                  sshd
+gdm-fingerprint                sssd-shadowutils
+gdm-fingerprint-auth-substack  su
+gdm-launch-environment         sudo
+gdm-password                   sudo-i
+gdm-password-auth-substack     su-l
+gdm-smartcard                  switchable-auth
+gdm-smartcard-auth-substack    system-auth
+gdm-switchable-auth            vlock
+gdm-switchable-auth-substack   vmtoolsd
+login
+
+/./etc/pkcs11:
+modules
+
+/./etc/pkcs11/modules:
+
+/./etc/pkgconfig:
+personality.d
+
+/./etc/pkgconfig/personality.d:
+
+/./etc/pki:
+ca-trust     fwupd           nssdb            rpm-gpg   swid
+consumer     fwupd-metadata  product          rsyslog   tls
+entitlement  java            product-default  sigstore
+
+/./etc/pki/ca-trust:
+ca-legacy.conf  extracted  README  source
+
+/./etc/pki/ca-trust/extracted:
+edk2  java  openssl  pem  README
+
+/./etc/pki/ca-trust/extracted/edk2:
+cacerts.bin  README
+
+/./etc/pki/ca-trust/extracted/java:
+cacerts  README
+
+/./etc/pki/ca-trust/extracted/openssl:
+ca-bundle.trust.crt  README
+
+/./etc/pki/ca-trust/extracted/pem:
+directory-hash       objsign-ca-bundle.pem  tls-ca-bundle.pem
+email-ca-bundle.pem  README
+
+/./etc/pki/ca-trust/extracted/pem/directory-hash:
+002c0b4f.0
+01419da9.0
+0179095f.0
+04f60c28.0
+062cdee6.0
+064e0aa9.0
+06dc52d5.0
+073bfcc5.0
+09789157.0
+0a775a30.0
+0b1b94ef.0
+0b9bc432.0
+0bf05006.0
+0d69c7e1.0
+0f5dc4f3.0
+0f6fa695.0
+1001acf7.0
+10531352.0
+128f4b91.0
+17882578.0
+1b0f7e5c.0
+1cef98f5.0
+1d3472b9.0
+1df5a75f.0
+1e08bfd1.0
+1e09d511.0
+1e1eab7c.0
+1e44ef15.0
+1e8e7201.0
+1f58a078.0
+252252d2.0
+2923b3f9.0
+2add47b6.0
+2ae6433e.0
+2c63f966.0
+2cc2056d.0
+2ccbdda3.0
+2d21b73c.0
+2d9dafe4.0
+302904dd.0
+304d27c3.0
+30e1580d.0
+31188b5e.0
+32888f65.0
+33ee480d.0
+3428dc64.0
+35105088.0
+36c6b318.0
+3afde786.0
+3bde41ac.0
+3c899c73.0
+3c9a4d3b.0
+3e359ba6.0
+3fb36b73.0
+40193066.0
+4042bcee.0
+41a3f684.0
+422cf4bf.0
+47b283f6.0
+48a195d8.0
+48bec511.0
+4be590e0.0
+4bfab552.0
+4c3982f2.0
+52b525c7.0
+53a1b57a.0
+5443e9e3.0
+54657681.0
+583ac115.0
+583d0756.0
+5860aaa6.0
+5931b5bc.0
+5acf816d.0
+5f15c80c.0
+5f47b495.0
+5f618aec.0
+5f9a69fa.0
+5fdd185d.0
+607986c7.0
+60afe812.0
+6187b673.0
+64316a39.0
+6805c744.0
+68dd7389.0
+6a9bdba3.0
+6b03dec0.0
+6b483515.0
+6c85d883.0
+6d41d539.0
+6fa5da56.0
+749e9e03.0
+75d1b2ed.0
+7719f463.0
+773e07ad.0
+7892ad52.0
+7a3adc42.0
+7a780d93.0
+7a7c655d.0
+7e067d03.0
+7f3d5d1d.0
+7fa05551.0
+8160b96c.0
+82223c44.0
+83e9984f.0
+8508e720.0
+85cde254.0
+865fbdf9.0
+8761519c.0
+878d9bca.0
+8794b4e3.0
+88950faa.0
+89c02a45.0
+8b4600ae.0
+8cb5ee0f.0
+8d6437c3.0
+8d81b251.0
+8d89cda1.0
+8f103249.0
+8f6cd7bb.0
+9046744a.0
+90c5a3c8.0
+9282e51c.0
+930ac5d2.0
+93851c9e.0
+9479c8c3.0
+9482e63a.0
+9576d26b.0
+9591a472.0
+95aff9e3.0
+9846683b.0
+985c1f52.0
+988a38cb.0
+98aaf404.0
+99e1b953.0
+9b46e03d.0
+9bf03295.0
+9cd9d94b.0
+9d04f354.0
+9e654b62.0
+9ef4a08a.0
+9f727ac7.0
+a09a51ae.0
+a2c66da8.0
+a3418fda.0
+a716d4ed.0
+a81e292b.0
+a89d74c2.0
+a94d09e5.0
+a9d40e02.0
+ab59055e.0
+ACCVRAIZ1.pem
+AC_RAIZ_FNMT-RCM.pem
+AC_RAIZ_FNMT-RCM_SERVIDORES_SEGUROS.pem
+Actalis_Authentication_Root_CA.pem
+Amazon_Root_CA_1.pem
+Amazon_Root_CA_2.pem
+Amazon_Root_CA_3.pem
+Amazon_Root_CA_4.pem
+ANF_Secure_Server_Root_CA.pem
+Atos_TrustedRoot_Root_CA_ECC_TLS_2021.pem
+Atos_TrustedRoot_Root_CA_RSA_TLS_2021.pem
+Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.pem
+b0d5255e.0
+b0e59380.0
+b0ed035a.0
+b30d5fda.0
+b433981b.0
+b7a5b843.0
+b7b40cb7.0
+b7db1890.0
+b81b93f0.0
+b8d25de6.0
+b92fd57f.0
+b936d1c6.0
+bb055c90.0
+bc3f2570.0
+bd43e1dd.0
+bf53fb88.0
+BJCA_Global_Root_CA1.pem
+BJCA_Global_Root_CA2.pem
+Buypass_Class_2_Root_CA.pem
+Buypass_Class_3_Root_CA.pem
+c01eb047.0
+c28a8a30.0
+c44cc0c0.0
+c491639e.0
+c7f1359b.0
+c90bc37d.0
+CA_Disig_Root_R2.pem
+cb1c3204.0
+cbb3f32b.0
+cbf06781.0
+cc450945.0
+cd58d51e.0
+cd8c0d63.0
+ce5e74ef.0
+Certainly_Root_E1.pem
+Certainly_Root_R1.pem
+Certigna_Root_CA.pem
+certSIGN_Root_CA_G2.pem
+Certum_EC-384_CA.pem
+Certum_Trusted_Network_CA_2.pem
+Certum_Trusted_Network_CA.pem
+Certum_Trusted_Root_CA.pem
+CFCA_EV_ROOT.pem
+COMODO_ECC_Certification_Authority.pem
+COMODO_RSA_Certification_Authority.pem
+d06393bb.0
+d16a5865.0
+d18e9066.0
+d39b0a2c.0
+d41b5e2a.0
+d4c339cb.0
+d4dae3dd.0
+d52c538d.0
+d59297b8.0
+d6325660.0
+d7746a63.0
+d96b65e2.0
+da0cfd1d.0
+da7377f6.0
+dc4d6a89.0
+dc99f41e.0
+dd8e9d41.0
+ddcda989.0
+de6d66f3.0
+dfc0fe80.0
+DigiCert_Assured_ID_Root_G2.pem
+DigiCert_Assured_ID_Root_G3.pem
+DigiCert_Global_Root_G2.pem
+DigiCert_Global_Root_G3.pem
+DigiCert_TLS_ECC_P384_Root_G5.pem
+DigiCert_TLS_RSA4096_Root_G5.pem
+DigiCert_Trusted_Root_G4.pem
+D-TRUST_BR_Root_CA_1_2020.pem
+D-TRUST_BR_Root_CA_2_2023.pem
+D-TRUST_EV_Root_CA_1_2020.pem
+D-TRUST_EV_Root_CA_2_2023.pem
+D-TRUST_Root_Class_3_CA_2_2009.pem
+D-TRUST_Root_Class_3_CA_2_EV_2009.pem
+e071171e.0
+e13665f9.0
+e18bfb83.0
+e35234b1.0
+e442e424.0
+e73d606e.0
+e7c037b4.0
+e8651083.0
+e868b802.0
+e8de2f56.0
+ecccd8db.0
+ed39abd0.0
+ed858448.0
+ee035825.0
+ee37c333.0
+ee532fd5.0
+eed8c118.0
+ef954a4e.0
+emSign_Root_CA_-_G1.pem
+e-Szigno_Root_CA_2017.pem
+e-Szigno_TLS_Root_CA_2023.pem
+f013ecaf.0
+f058632f.0
+f0c70a8d.0
+f30dd6ad.0
+f44703f1.0
+f459871d.0
+f51bb24c.0
+f8fc53da.0
+faf4fe6b.0
+fb5fa911.0
+fb717492.0
+fc5a8f99.0
+fd08c599.0
+fd64f3fc.0
+fe8a2cd8.0
+feffd413.0
+ff34af3f.0
+ffa7f1eb.0
+ffdd40f9.0
+GDCA_TrustAUTH_R5_ROOT.pem
+GlobalSign_ECC_Root_CA_-_R4.pem
+GlobalSign_ECC_Root_CA_-_R5.pem
+GlobalSign_Root_CA_-_R3.pem
+GlobalSign_Root_CA_-_R6.pem
+GlobalSign_Root_E46.pem
+GlobalSign_Root_R46.pem
+Go_Daddy_Root_Certificate_Authority_-_G2.pem
+GTS_Root_R1.pem
+GTS_Root_R3.pem
+GTS_Root_R4.pem
+HARICA_TLS_ECC_Root_CA_2021.pem
+HARICA_TLS_RSA_Root_CA_2021.pem
+Hellenic_Academic_and_Research_Institutions_ECC_RootCA_2015.pem
+Hellenic_Academic_and_Research_Institutions_RootCA_2015.pem
+HiPKI_Root_CA_-_G1.pem
+Hongkong_Post_Root_CA_3.pem
+IdenTrust_Commercial_Root_CA_1.pem
+IdenTrust_Public_Sector_Root_CA_1.pem
+ISRG_Root_X1.pem
+ISRG_Root_X2.pem
+Izenpe.com.pem
+Microsec_e-Szigno_Root_CA_2009.pem
+Microsoft_ECC_Root_Certificate_Authority_2017.pem
+Microsoft_RSA_Root_Certificate_Authority_2017.pem
+NAVER_Global_Root_Certification_Authority.pem
+NetLock_Arany__Class_Gold__F__tan__s__tv__ny.pem
+OISTE_Server_Root_ECC_G1.pem
+OISTE_Server_Root_RSA_G1.pem
+OISTE_WISeKey_Global_Root_GB_CA.pem
+OISTE_WISeKey_Global_Root_GC_CA.pem
+QuoVadis_Root_CA_1_G3.pem
+QuoVadis_Root_CA_2_G3.pem
+QuoVadis_Root_CA_3_G3.pem
+SECOM_TLS_ECC_Root_CA_2024.pem
+SECOM_TLS_RSA_Root_CA_2024.pem
+Sectigo_Public_Server_Authentication_Root_E46.pem
+Sectigo_Public_Server_Authentication_Root_R46.pem
+SecureSign_Root_CA14.pem
+SecureSign_Root_CA15.pem
+Security_Communication_ECC_RootCA1.pem
+Security_Communication_RootCA2.pem
+SSL.com_EV_Root_Certification_Authority_ECC.pem
+SSL.com_EV_Root_Certification_Authority_RSA_R2.pem
+SSL.com_Root_Certification_Authority_ECC.pem
+SSL.com_Root_Certification_Authority_RSA.pem
+SSL.com_TLS_ECC_Root_CA_2022.pem
+SSL.com_TLS_RSA_Root_CA_2022.pem
+Starfield_Root_Certificate_Authority_-_G2.pem
+Starfield_Services_Root_Certificate_Authority_-_G2.pem
+SwissSign_RSA_TLS_Root_CA_2022_-_1.pem
+SZAFIR_ROOT_CA2.pem
+Telekom_Security_TLS_ECC_Root_2020.pem
+Telekom_Security_TLS_RSA_Root_2023.pem
+Telia_EC_TLS_Root_CA_v3.pem
+Telia_Root_CA_v2.pem
+Telia_RSA_TLS_Root_CA_v3.pem
+TrustAsia_Global_Root_CA_G3.pem
+TrustAsia_Global_Root_CA_G4.pem
+TrustAsia_TLS_ECC_Root_CA.pem
+TrustAsia_TLS_RSA_Root_CA.pem
+T-TeleSec_GlobalRoot_Class_2.pem
+T-TeleSec_GlobalRoot_Class_3.pem
+TUBITAK_Kamu_SM_SSL_Kok_Sertifikasi_-_Surum_1.pem
+TunTrust_Root_CA.pem
+TWCA_CYBER_Root_CA.pem
+TWCA_Global_Root_CA.pem
+TWCA_Root_Certification_Authority.pem
+UCA_Extended_Validation_Root.pem
+UCA_Global_G2_Root.pem
+USERTrust_ECC_Certification_Authority.pem
+USERTrust_RSA_Certification_Authority.pem
+vTrus_ECC_Root_CA.pem
+vTrus_Root_CA.pem
+
+/./etc/pki/ca-trust/source:
+anchors  blocklist  ca-bundle.legacy.crt  README
+
+/./etc/pki/ca-trust/source/anchors:
+
+/./etc/pki/ca-trust/source/blocklist:
+
+/./etc/pki/consumer:
+cert.pem  key.pem
+
+/./etc/pki/entitlement:
+4428442399594381554-key.pem  4428442399594381554.pem
+
+/./etc/pki/fwupd:
+LVFS-CA-2025PQ.pem  LVFS-CA.pem
+
+/./etc/pki/fwupd-metadata:
+LVFS-CA-2025PQ.pem  LVFS-CA.pem
+
+/./etc/pki/java:
+cacerts
+
+/./etc/pki/nssdb:
+cert9.db  key4.db  pkcs11.txt
+
+/./etc/pki/product:
+
+/./etc/pki/product-default:
+479.pem
+
+/./etc/pki/rpm-gpg:
+ISV-Container-signing-key  RPM-GPG-KEY-redhat-release
+RPM-GPG-KEY-redhat-beta
+ls: cannot open directory '/./etc/pki/rsyslog': Permission denied
+
+/./etc/pki/sigstore:
+REKOR-signing-key  SIGSTORE-redhat-release3
+
+/./etc/pki/swid:
+CA
+
+/./etc/pki/swid/CA:
+redhat.com
+
+/./etc/pki/swid/CA/redhat.com:
+redhatcodesignca.cert
+
+/./etc/pki/tls:
+cert.pem  ct_log_list.cnf  misc         openssl.d
+certs     fips_local.cnf   openssl.cnf  private
+
+/./etc/pki/tls/certs:
+002c0b4f.0  3afde786.0  7a780d93.0  a716d4ed.0           d96b65e2.0
+01419da9.0  3bde41ac.0  7a7c655d.0  a81e292b.0           da0cfd1d.0
+0179095f.0  3c899c73.0  7e067d03.0  a89d74c2.0           da7377f6.0
+04f60c28.0  3c9a4d3b.0  7f3d5d1d.0  a94d09e5.0           dc4d6a89.0
+062cdee6.0  3e359ba6.0  7fa05551.0  a9d40e02.0           dc99f41e.0
+064e0aa9.0  3fb36b73.0  8160b96c.0  ab59055e.0           dd8e9d41.0
+06dc52d5.0  40193066.0  82223c44.0  b0d5255e.0           ddcda989.0
+073bfcc5.0  4042bcee.0  83e9984f.0  b0e59380.0           de6d66f3.0
+09789157.0  41a3f684.0  8508e720.0  b0ed035a.0           dfc0fe80.0
+0a775a30.0  422cf4bf.0  85cde254.0  b30d5fda.0           e071171e.0
+0b1b94ef.0  47b283f6.0  865fbdf9.0  b433981b.0           e13665f9.0
+0b9bc432.0  48a195d8.0  8761519c.0  b7a5b843.0           e18bfb83.0
+0bf05006.0  48bec511.0  878d9bca.0  b7b40cb7.0           e35234b1.0
+0d69c7e1.0  4be590e0.0  8794b4e3.0  b7db1890.0           e442e424.0
+0f5dc4f3.0  4bfab552.0  88950faa.0  b81b93f0.0           e73d606e.0
+0f6fa695.0  4c3982f2.0  89c02a45.0  b8d25de6.0           e7c037b4.0
+1001acf7.0  52b525c7.0  8b4600ae.0  b92fd57f.0           e8651083.0
+10531352.0  53a1b57a.0  8cb5ee0f.0  b936d1c6.0           e868b802.0
+128f4b91.0  5443e9e3.0  8d6437c3.0  bb055c90.0           e8de2f56.0
+17882578.0  54657681.0  8d81b251.0  bc3f2570.0           ecccd8db.0
+1b0f7e5c.0  583ac115.0  8d89cda1.0  bd43e1dd.0           ed39abd0.0
+1cef98f5.0  583d0756.0  8f103249.0  bf53fb88.0           ed858448.0
+1d3472b9.0  5860aaa6.0  8f6cd7bb.0  c01eb047.0           ee035825.0
+1df5a75f.0  5931b5bc.0  9046744a.0  c28a8a30.0           ee37c333.0
+1e08bfd1.0  5acf816d.0  90c5a3c8.0  c44cc0c0.0           ee532fd5.0
+1e09d511.0  5f15c80c.0  9282e51c.0  c491639e.0           eed8c118.0
+1e1eab7c.0  5f47b495.0  930ac5d2.0  c7f1359b.0           ef954a4e.0
+1e44ef15.0  5f618aec.0  93851c9e.0  c90bc37d.0           f013ecaf.0
+1e8e7201.0  5f9a69fa.0  9479c8c3.0  ca-bundle.crt        f058632f.0
+1f58a078.0  5fdd185d.0  9482e63a.0  ca-bundle.trust.crt  f0c70a8d.0
+252252d2.0  607986c7.0  9576d26b.0  cb1c3204.0           f30dd6ad.0
+2923b3f9.0  60afe812.0  9591a472.0  cbb3f32b.0           f44703f1.0
+2add47b6.0  6187b673.0  95aff9e3.0  cbf06781.0           f459871d.0
+2ae6433e.0  64316a39.0  9846683b.0  cc450945.0           f51bb24c.0
+2c63f966.0  6805c744.0  985c1f52.0  cd58d51e.0           f8fc53da.0
+2cc2056d.0  68dd7389.0  988a38cb.0  cd8c0d63.0           faf4fe6b.0
+2ccbdda3.0  6a9bdba3.0  98aaf404.0  ce5e74ef.0           fb5fa911.0
+2d21b73c.0  6b03dec0.0  99e1b953.0  d06393bb.0           fb717492.0
+2d9dafe4.0  6b483515.0  9b46e03d.0  d16a5865.0           fc5a8f99.0
+302904dd.0  6c85d883.0  9bf03295.0  d18e9066.0           fd08c599.0
+304d27c3.0  6d41d539.0  9cd9d94b.0  d39b0a2c.0           fd64f3fc.0
+30e1580d.0  6fa5da56.0  9d04f354.0  d41b5e2a.0           fe8a2cd8.0
+31188b5e.0  749e9e03.0  9e654b62.0  d4c339cb.0           feffd413.0
+32888f65.0  75d1b2ed.0  9ef4a08a.0  d4dae3dd.0           ff34af3f.0
+33ee480d.0  7719f463.0  9f727ac7.0  d52c538d.0           ffa7f1eb.0
+3428dc64.0  773e07ad.0  a09a51ae.0  d59297b8.0           ffdd40f9.0
+35105088.0  7892ad52.0  a2c66da8.0  d6325660.0
+36c6b318.0  7a3adc42.0  a3418fda.0  d7746a63.0
+
+/./etc/pki/tls/misc:
+
+/./etc/pki/tls/openssl.d:
+pkcs11-provider.conf
+
+/./etc/pki/tls/private:
+
+/./etc/plymouth:
+plymouthd.conf
+
+/./etc/pm:
+config.d  power.d  sleep.d
+
+/./etc/pm/config.d:
+
+/./etc/pm/power.d:
+
+/./etc/pm/sleep.d:
+
+/./etc/polkit-1:
+localauthority  localauthority.conf.d  rules.d
+ls: cannot open directory '/./etc/polkit-1/localauthority': Permission denied
+
+/./etc/polkit-1/localauthority.conf.d:
+ls: cannot open directory '/./etc/polkit-1/rules.d': Permission denied
+
+/./etc/popt.d:
+
+/./etc/profile.d:
+70-systemd-shell-extra.sh  colorxzgrep.sh  gawk.csh    PackageKit.sh
+bash-color-prompt.sh       colorzgrep.csh  gawk.sh     sh.local
+bash_completion.sh         colorzgrep.sh   gnupg2.csh  vte.csh
+colorgrep.csh              csh.local       gnupg2.sh   vte.sh
+colorgrep.sh               debuginfod.csh  lang.csh    which2.csh
+colorls.csh                debuginfod.sh   lang.sh     which2.sh
+colorls.sh                 flatpak.csh     less.csh
+colorxzgrep.csh            flatpak.sh      less.sh
+
+/./etc/pulse:
+client.conf
+
+/./etc/qemu-ga:
+fsfreeze-hook  fsfreeze-hook.d
+
+/./etc/qemu-ga/fsfreeze-hook.d:
+
+/./etc/ras:
+dimm_labels.d
+
+/./etc/ras/dimm_labels.d:
+
+/./etc/rc.d:
+init.d  rc.local
+
+/./etc/rc.d/init.d:
+README
+
+/./etc/reader.conf.d:
+libccidtwin
+
+/./etc/request-key.d:
+
+/./etc/rhc:
+
+/./etc/rhsm:
+ca  facts  pluginconf.d  rhsm.conf  rhsm.conf.rpmnew  syspurpose
+
+/./etc/rhsm/ca:
+redhat-entitlement-authority.pem  redhat-uep.pem
+
+/./etc/rhsm/facts:
+insights-client.facts
+
+/./etc/rhsm/pluginconf.d:
+
+/./etc/rhsm/syspurpose:
+syspurpose.json  valid_fields.json
+
+/./etc/rpm:
+
+/./etc/rsyslog.d:
+
+/./etc/rwtab.d:
+logrotate  sssd
+
+/./etc/samba:
+lmhosts  smb.conf  smb.conf.example
+
+/./etc/sane.d:
+abaton.conf          dll.conf       leo.conf         s9036.conf
+agfafocus.conf       dll.d          lexmark.conf     sceptre.conf
+airscan.conf         dmc.conf       ma1509.conf      sharp.conf
+apple.conf           epjitsu.conf   magicolor.conf   sm3840.conf
+artec.conf           epson2.conf    matsushita.conf  snapscan.conf
+artec_eplus48u.conf  epson.conf     microtek2.conf   sp15c.conf
+avision.conf         epsonds.conf   microtek.conf    st400.conf
+bh.conf              fujitsu.conf   mustek.conf      stv680.conf
+canon630u.conf       genesys.conf   mustek_pp.conf   tamarack.conf
+canon.conf           gphoto2.conf   mustek_usb.conf  teco1.conf
+canon_dr.conf        gt68xx.conf    nec.conf         teco2.conf
+canon_lide70.conf    hp3900.conf    net.conf         teco3.conf
+canon_pp.conf        hp4200.conf    p5.conf          test.conf
+cardscan.conf        hp5400.conf    pie.conf         u12.conf
+coolscan2.conf       hp.conf        pieusb.conf      umax1220u.conf
+coolscan3.conf       hpsj5s.conf    pixma.conf       umax.conf
+coolscan.conf        hs2p.conf      plustek.conf     umax_pp.conf
+dc210.conf           ibm.conf       plustek_pp.conf  v4l.conf
+dc240.conf           kodakaio.conf  qcam.conf        xerox_mfp.conf
+dc25.conf            kodak.conf     ricoh.conf
+dell1600n_net.conf   kvs1025.conf   rts8891.conf
+
+/./etc/sane.d/dll.d:
+airscan  hpaio
+
+/./etc/sasl2:
+
+/./etc/security:
+access.conf    limits.conf     namespace.init  pwquality.conf
+chroot.conf    limits.d        opasswd         pwquality.conf.d
+faillock.conf  namespace.conf  pam_env.conf    sepermit.conf
+group.conf     namespace.d     pwhistory.conf  time.conf
+
+/./etc/security/limits.d:
+25-pw-rlimits.conf
+
+/./etc/security/namespace.d:
+
+/./etc/security/pwquality.conf.d:
+
+/./etc/selinux:
+config  semanage.conf  targeted
+
+/./etc/selinux/targeted:
+booleans.subs_dist  contexts  logins  policy  setrans.conf  seusers
+
+/./etc/selinux/targeted/contexts:
+customizable_types  lxc_contexts       userhelper_context
+dbus_contexts       openssh_contexts   users
+default_contexts    removable_context  virtual_domain_context
+default_type        securetty_types    virtual_image_context
+failsafe_context    sepgsql_contexts   x_contexts
+files               snapperd_contexts
+initrc_context      systemd_contexts
+
+/./etc/selinux/targeted/contexts/files:
+file_contexts           file_contexts.homedirs.bin  file_contexts.subs
+file_contexts.bin       file_contexts.local         file_contexts.subs_dist
+file_contexts.homedirs  file_contexts.local.bin     media
+
+/./etc/selinux/targeted/contexts/users:
+container_u  root     sysadm_u      user_u
+guest_u      staff_u  unconfined_u  xguest_u
+
+/./etc/selinux/targeted/logins:
+
+/./etc/selinux/targeted/policy:
+policy.35
+
+/./etc/setroubleshoot:
+setroubleshoot.conf
+
+/./etc/sgml:
+docbook
+
+/./etc/sgml/docbook:
+xmlcatalog
+
+/./etc/skel:
+
+/./etc/smartmontools:
+smartd.conf  smartd_warning.d  smartd_warning.sh
+
+/./etc/smartmontools/smartd_warning.d:
+
+/./etc/sos:
+cleaner  extras.d  groups.d  presets.d  sos.conf
+ls: cannot open directory '/./etc/sos/cleaner': Permission denied
+
+/./etc/sos/extras.d:
+
+/./etc/sos/groups.d:
+
+/./etc/sos/presets.d:
+
+/./etc/speech-dispatcher:
+clients  modules  speechd.conf
+
+/./etc/speech-dispatcher/clients:
+emacs.conf
+
+/./etc/speech-dispatcher/modules:
+cicero.conf        espeak-ng.conf          mimic3-generic.conf
+dtk-generic.conf   llia_phon-generic.conf  swift-generic.conf
+epos-generic.conf  mary-generic.conf
+
+/./etc/ssh:
+moduli        sshd_config.d           ssh_host_ed25519_key.pub
+ssh_config    ssh_host_ecdsa_key      ssh_host_rsa_key
+ssh_config.d  ssh_host_ecdsa_key.pub  ssh_host_rsa_key.pub
+sshd_config   ssh_host_ed25519_key
+
+/./etc/ssh/ssh_config.d:
+50-redhat.conf
+ls: cannot open directory '/./etc/ssh/sshd_config.d': Permission denied
+
+/./etc/ssl:
+cert.pem  certs  ct_log_list.cnf  openssl.cnf  README
+ls: cannot open directory '/./etc/sssd': Permission denied
+
+/./etc/statetab.d:
+ls: cannot open directory '/./etc/sudoers.d': Permission denied
+
+/./etc/swid:
+swidtags.d
+
+/./etc/swid/swidtags.d:
+redhat.com
+
+/./etc/sysconfig:
+anaconda   irqbalance  nftables.conf  run-parts      wpa_supplicant
+atd        kdump       qemu-ga        samba          wsdd
+chronyd    kernel      raid-check     selinux
+crond      man-db      rasdaemon      smartmontools
+firewalld  network     rsyslog        sshd
+
+/./etc/sysctl.d:
+99-sysctl.conf
+
+/./etc/systemd:
+network  system  system.conf.d  user
+
+/./etc/systemd/network:
+
+/./etc/systemd/system:
+ bluetooth.target.wants
+ ctrl-alt-del.target
+ dbus-org.bluez.service
+ dbus-org.fedoraproject.FirewallD1.service
+ dbus-org.freedesktop.Avahi.service
+ dbus-org.freedesktop.ModemManager1.service
+ dbus-org.freedesktop.nm-dispatcher.service
+ dbus.service
+ default.target
+ default.target.wants
+'dev-virtio\x2dports-org.qemu.guest_agent.0.device.wants'
+ display-manager.service
+ getty.target.wants
+ graphical.target.wants
+ multi-user.target.wants
+ network-online.target.wants
+ printer.target.wants
+ sockets.target.wants
+ sysinit.target.wants
+ timers.target.wants
+ vmtoolsd.service.requires
+
+/./etc/systemd/system/bluetooth.target.wants:
+bluetooth.service
+
+/./etc/systemd/system/default.target.wants:
+nvmefc-boot-connections.service
+
+'/./etc/systemd/system/dev-virtio\x2dports-org.qemu.guest_agent.0.device.wants':
+qemu-guest-agent.service
+
+/./etc/systemd/system/getty.target.wants:
+getty@tty1.service
+
+/./etc/systemd/system/graphical.target.wants:
+accounts-daemon.service  switcheroo-control.service  udisks2.service
+rtkit-daemon.service     tuned-ppd.service           upower.service
+
+/./etc/systemd/system/multi-user.target.wants:
+atd.service                   mdmonitor.service
+auditd.service                ModemManager.service
+audit-rules.service           NetworkManager.service
+avahi-daemon.service          remote-cryptsetup.target
+chronyd.service               remote-fs.target
+crond.service                 rhsmcertd.service
+cups.path                     rsyslog.service
+cups.service                  smartd.service
+firewalld.service             sshd.service
+insights-client-boot.service  sssd.service
+irqbalance.service            tuned.service
+kdump.service                 vboxadd.service
+libstoragemgmt.service        vboxadd-service.service
+mcelog.service                vmtoolsd.service
+
+/./etc/systemd/system/network-online.target.wants:
+NetworkManager-wait-online.service
+
+/./etc/systemd/system/printer.target.wants:
+cups.service
+
+/./etc/systemd/system/sockets.target.wants:
+avahi-daemon.socket  dm-event.socket  sssd-kcm.socket
+cockpit.socket       iscsid.socket    systemd-userdbd.socket
+cups.socket          iscsiuio.socket
+dbus.socket          pcscd.socket
+
+/./etc/systemd/system/sysinit.target.wants:
+fips-crypto-policy-overlay.service  selinux-autorelabel-mark.service
+iscsi-onboot.service                systemd-confext.service
+iscsi-starter.service               systemd-network-generator.service
+lvm2-lvmpolld.socket                systemd-pstore.service
+lvm2-monitor.service                systemd-sysext.service
+multipathd.service
+
+/./etc/systemd/system/timers.target.wants:
+dnf-makecache.timer  fwupd-refresh.timer  plocate-updatedb.timer
+fstrim.timer         logrotate.timer      raid-check.timer
+
+/./etc/systemd/system/vmtoolsd.service.requires:
+vgauthd.service
+
+/./etc/systemd/system.conf.d:
+00-tuned.conf
+
+/./etc/systemd/user:
+basic.target.wants           pipewire-session-manager.service
+dbus-org.bluez.obex.service  sockets.target.wants
+dbus.service                 timers.target.wants
+pipewire.service.wants
+
+/./etc/systemd/user/basic.target.wants:
+systemd-tmpfiles-setup.service
+
+/./etc/systemd/user/pipewire.service.wants:
+wireplumber.service
+
+/./etc/systemd/user/sockets.target.wants:
+dbus.socket  pipewire-pulse.socket  pipewire.socket
+
+/./etc/systemd/user/timers.target.wants:
+grub-boot-success.timer  systemd-tmpfiles-clean.timer
+
+/./etc/terminfo:
+
+/./etc/tmpfiles.d:
+sos.conf
+
+/./etc/tpm2-tss:
+fapi-config.json  fapi-profiles
+
+/./etc/tpm2-tss/fapi-profiles:
+P_ECCP256SHA256.json  P_RSA2048SHA256.json
+P_ECCP384SHA384.json  P_RSA3072SHA384.json
+
+/./etc/tuned:
+active_profile       ppd_base_profile  profiles
+bootcmdline          ppd.conf          recommend.d
+post_loaded_profile  profile_mode      tuned-main.conf
+
+/./etc/tuned/profiles:
+
+/./etc/tuned/recommend.d:
+
+/./etc/udev:
+hwdb.bin  hwdb.d  rules.d
+
+/./etc/udev/hwdb.d:
+
+/./etc/udev/rules.d:
+60-vboxadd.rules
+
+/./etc/udisks2:
+mount_options.conf.example  udisks2.conf
+
+/./etc/UPower:
+UPower.conf
+
+/./etc/vmware-tools:
+poweroff-vm-default  scripts             tools.conf.example
+poweron-vm-default   statechange.subr    vgauth
+resume-vm-default    suspend-vm-default  vgauth.conf
+
+/./etc/vmware-tools/scripts:
+vmware
+
+/./etc/vmware-tools/scripts/vmware:
+network
+
+/./etc/vmware-tools/vgauth:
+schemas
+
+/./etc/vmware-tools/vgauth/schemas:
+catalog.xml                    XMLSchema.dtd
+datatypes.dtd                  XMLSchema-hasFacetAndProperty.xsd
+saml-schema-assertion-2.0.xsd  XMLSchema-instance.xsd
+xenc-schema.xsd                XMLSchema.xsd
+xmldsig-core-schema.xsd        xml.xsd
+
+/./etc/vulkan:
+explicit_layer.d  icd.d  implicit_layer.d
+
+/./etc/vulkan/explicit_layer.d:
+
+/./etc/vulkan/icd.d:
+
+/./etc/vulkan/implicit_layer.d:
+
+/./etc/wireplumber:
+bluetooth.lua.d  common  main.lua.d  policy.lua.d
+
+/./etc/wireplumber/bluetooth.lua.d:
+
+/./etc/wireplumber/common:
+
+/./etc/wireplumber/main.lua.d:
+
+/./etc/wireplumber/policy.lua.d:
+
+/./etc/wpa_supplicant:
+wpa_supplicant.conf
+
+/./etc/X11:
+applnk  fontpath.d  xinit  xorg.conf.d  Xsession.d
+
+/./etc/X11/applnk:
+
+/./etc/X11/fontpath.d:
+liberation-mono-fonts
+
+/./etc/X11/xinit:
+xinitrc.d  xinput.d
+
+/./etc/X11/xinit/xinitrc.d:
+50-systemd-user.sh  98vboxadd-xclient.sh
+
+/./etc/X11/xinit/xinput.d:
+
+/./etc/X11/xorg.conf.d:
+00-keyboard.conf
+
+/./etc/X11/Xsession.d:
+90xbrlapi  98vboxadd-xclient
+
+/./etc/xdg:
+autostart  systemd         user-dirs.defaults
+menus      user-dirs.conf  Xwayland-session.d
+
+/./etc/xdg/autostart:
+at-spi-dbus-bus.desktop
+geoclue-demo-agent.desktop
+gnome-initial-setup-copy-worker.desktop
+gnome-initial-setup-first-login.desktop
+gnome-keyring-pkcs11.desktop
+gnome-keyring-secrets.desktop
+gnome-keyring-ssh.desktop
+orca-autostart.desktop
+org.gnome.Evolution-alarm-notify.desktop
+org.gnome.SettingsDaemon.A11ySettings.desktop
+org.gnome.SettingsDaemon.Color.desktop
+org.gnome.SettingsDaemon.Datetime.desktop
+org.gnome.SettingsDaemon.DiskUtilityNotify.desktop
+org.gnome.SettingsDaemon.Housekeeping.desktop
+org.gnome.SettingsDaemon.Keyboard.desktop
+org.gnome.SettingsDaemon.MediaKeys.desktop
+org.gnome.SettingsDaemon.Power.desktop
+org.gnome.SettingsDaemon.PrintNotifications.desktop
+org.gnome.SettingsDaemon.Rfkill.desktop
+org.gnome.SettingsDaemon.ScreensaverProxy.desktop
+org.gnome.SettingsDaemon.Sharing.desktop
+org.gnome.SettingsDaemon.Smartcard.desktop
+org.gnome.SettingsDaemon.Sound.desktop
+org.gnome.SettingsDaemon.Subscription.desktop
+org.gnome.SettingsDaemon.UsbProtection.desktop
+org.gnome.SettingsDaemon.Wacom.desktop
+org.gnome.SettingsDaemon.Wwan.desktop
+org.gnome.SettingsDaemon.XSettings.desktop
+org.gnome.Software.desktop
+spice-vdagent.desktop
+tracker-miner-fs-3.desktop
+user-dirs-update-gtk.desktop
+vboxclient.desktop
+vmware-user.desktop
+xdg-user-dirs.desktop
+
+/./etc/xdg/menus:
+applications.menu  applications-merged  gnome-applications.menu
+
+/./etc/xdg/menus/applications-merged:
+
+/./etc/xdg/systemd:
+user
+
+/./etc/xdg/Xwayland-session.d:
+00-at-spi  00-xrdb  10-ibus-x11
+
+/./etc/xml:
+catalog  mallard
+
+/./etc/xml/mallard:
+catalog
+
+/./etc/yggdrasil:
+config.toml
+
+/./etc/yggdrasil-worker-package-manager:
+config.toml
+
+/./etc/yum:
+pluginconf.d  protected.d  vars
+
+/./etc/yum.repos.d:
+redhat.repo
+
+/./home:
+danesmith03
+
+/./home/danesmith03:
+Desktop    Downloads  output    Public     Videos
+Documents  Music      Pictures  Templates
+
+/./home/danesmith03/Desktop:
+labHelper  labs
+
+/./home/danesmith03/Desktop/labHelper:
+lab.sh  README.md
+
+/./home/danesmith03/Desktop/labs:
+chapter02_lab02_UsingIORedirectionAndPipes.txt  README.md
+
+/./home/danesmith03/Documents:
+
+/./home/danesmith03/Downloads:
+
+/./home/danesmith03/Music:
+
+/./home/danesmith03/Pictures:
+
+/./home/danesmith03/Public:
+
+/./home/danesmith03/Templates:
+
+/./home/danesmith03/Videos:
+
+/./media:
+
+/./mnt:
+cdrom
+
+/./mnt/cdrom:
+
+/./opt:
+VBoxGuestAdditions-7.2.22
+
+/./opt/VBoxGuestAdditions-7.2.22:
+bin  init  LICENSE  other  routines.sh  sbin  src  uninstall.sh
+
+/./opt/VBoxGuestAdditions-7.2.22/bin:
+VBoxAudioTest  VBoxClient  VBoxControl  VBoxDRMClient
+
+/./opt/VBoxGuestAdditions-7.2.22/init:
+vboxadd  vboxadd-service  vboxadd-x11
+
+/./opt/VBoxGuestAdditions-7.2.22/other:
+98vboxadd-xclient             vboxmouse_drv.o       vboxvideo_drv_15.so
+check_module_dependencies.sh  vboxvideo_drv_110.so  vboxvideo_drv_16.so
+mount.vboxsf                  vboxvideo_drv_111.so  vboxvideo_drv_17.so
+pam_vbox.so                   vboxvideo_drv_112.so  vboxvideo_drv_18.so
+vbox_accel.pp                 vboxvideo_drv_113.so  vboxvideo_drv_19.so
+vboxclient.desktop            vboxvideo_drv_114.so  vboxvideo_drv_70.so
+vboxmouse_drv_13.so           vboxvideo_drv_115.so  vboxvideo_drv_71.so
+vboxmouse_drv_14.so           vboxvideo_drv_116.so  vboxvideo_drv.o
+vboxmouse_drv_15.so           vboxvideo_drv_117.so  vboxvideo.ids
+vboxmouse_drv_16.so           vboxvideo_drv_118.so  vbox_x11.pp
+vboxmouse_drv_70.so           vboxvideo_drv_13.so   x11config.sh
+vboxmouse_drv_71.so           vboxvideo_drv_14.so
+
+/./opt/VBoxGuestAdditions-7.2.22/sbin:
+VBoxService
+
+/./opt/VBoxGuestAdditions-7.2.22/src:
+vboxguest-7.2.22
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22:
+build_in_tmp  Makefile  vboxguest  vboxsf  vboxvideo
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest:
+combined-agnostic.c     VBox
+combined-os-specific.c  VBoxGuest-common.c
+common                  VBoxGuestInternal.h
+generic                 VBoxGuest-linux.c
+include                 VBoxGuestR0LibGenericRequest.c
+Makefile                VBoxGuestR0LibHGCMInternal.c
+Makefile-footer.gmk     VBoxGuestR0LibInit.c
+Makefile-header.gmk     VBoxGuestR0LibInternal.h
+product-generated.h     VBoxGuestR0LibPhysHeap.c
+r0drv                   VBoxGuestR0LibVMMDev.c
+revision-generated.h    version-generated.h
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/common:
+alloc  asm  checksum  err  log  math  misc  string  table  time
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/common/alloc:
+alloc.c  heapsimple.c
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/common/asm:
+ASMMultU64ByU32DivByU32-generic.c
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/common/checksum:
+crc32.c
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/common/err:
+errinfo.c  RTErrConvertFromErrno.c  RTErrConvertToErrno.c
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/common/log:
+log.c     logellipsis.c  logrel.c          RTLogCreateEx.c
+logcom.c  logformat.c    logrelellipsis.c
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/common/math:
+gcc
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/common/math/gcc:
+divdi3.c     moddi3.c   quad.h     udivmoddi4.c
+divmoddi4.c  qdivrem.c  udivdi3.c  umoddi3.c
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/common/misc:
+assert.c            RTAssertMsg2AddWeak.c   RTAssertMsg2Weak.c
+RTAssertMsg1Weak.c  RTAssertMsg2AddWeakV.c  RTAssertMsg2WeakV.c
+RTAssertMsg2Add.c   RTAssertMsg2.c          thread.c
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/common/string:
+RTStrCat.c        RTStrNCmp.c        strprintf2.c
+RTStrCmp.c        RTStrNICmpAscii.c  strprintf2-ellipsis.c
+RTStrCopy.c       RTStrNLen.c        strprintf.c
+RTStrCopyEx.c     strformat.c        strprintf-ellipsis.c
+RTStrCopyP.c      strformatnum.c     strtonum.c
+RTStrEnd.c        strformatrt.c      utf-8.c
+RTStrFormat.c     strformattype.c
+RTStrICmpAscii.c  stringalloc.c
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/common/table:
+avl_Base.cpp.h       avl_GetBestFit.cpp.h  avl_RemoveBestFit.cpp.h
+avl_Destroy.cpp.h    avl_Get.cpp.h
+avl_DoWithAll.cpp.h  avlpv.c
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/common/time:
+time.c
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/generic:
+errvars-generic.c                RTSemEventMultiWait-2-ex-generic.c
+mppresent-generic.c              RTSemEventMultiWaitNoResume-2-ex-generic.c
+RTAssertShouldPanic-generic.c    RTSemEventWait-2-ex-generic.c
+RTLogWriteStdErr-stub-generic.c  RTSemEventWaitNoResume-2-ex-generic.c
+RTLogWriteStdOut-stub-generic.c  rtStrFormatKernelAddress-generic.c
+RTLogWriteVmm-stub-generic.c     system-page-size-generic.c
+RTMpGetCoreCount-generic.c
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/include:
+internal  iprt  VBox
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/include/internal:
+assert.h    iprt.h           magics.h  memobj.h   sched.h   thread.h
+initterm.h  lockvalidator.h  mem.h     process.h  string.h  time.h
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/include/iprt:
+alloca.h         cpuset.h    latin1.h         nocrt        system.h
+alloc.h          crc.h       ldr.h            param.h      thread.h
+asm-amd64-x86.h  ctype.h     linux            path.h       time.h
+asm-arm.h        dbg.h       list.h           power.h      timer.h
+asm.h            errcore.h   lockvalidator.h  process.h    types.h
+asm-math.h       err.h       log.h            semaphore.h  uint64.h
+asm-mem.h        errno.h     mangling.h       sg.h         uni.h
+assertcompile.h  file.h      mem.h            spinlock.h   utf16.h
+assert.h         fs.h        memobj.h         stdarg.h     x86.h
+avl.h            heap.h      mp.h             stdint.h     x86-helpers.h
+cdefs.h          initterm.h  net.h            string.h
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/include/iprt/linux:
+version.h
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/include/iprt/nocrt:
+limits.h
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/include/VBox:
+cdefs.h       ostypes.h             VBoxGuest.h          vmm
+err.h         param.h               VBoxGuestLib.h       VMMDevCoreTypes.h
+HostServices  types.h               VBoxGuestMangling.h  VMMDev.h
+log.h         VBoxGuestCoreTypes.h  version.h
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/include/VBox/HostServices:
+GuestPropertySvc.h
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/include/VBox/vmm:
+cpuidcall.h
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/r0drv:
+alloc-r0drv.c     linux                   powernotification-r0drv.c
+alloc-r0drv.h     memobj-r0drv.c          power-r0drv.h
+generic           mpnotification-r0drv.c  RTR0DbgKrnlInfoGetFunction.c
+initterm-r0drv.c  mp-r0drv.h              RTR0DbgKrnlInfoGetSymbol.c
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/r0drv/generic:
+semspinmutex-r0drv-generic.c
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/r0drv/linux:
+alloc-r0drv-linux.c               semevent-r0drv-linux.c
+assert-r0drv-linux.c              semfastmutex-r0drv-linux.c
+dbgkrnlinfo-r0drv-linux.c         semmutex-r0drv-linux.c
+fileio-r0drv-linux.c              spinlock-r0drv-linux.c
+initterm-r0drv-linux.c            string.h
+memobj-r0drv-linux.c              the-linux-kernel.h
+memuserkernel-r0drv-linux.c       thread2-r0drv-linux.c
+mpnotification-r0drv-linux.c      thread-r0drv-linux.c
+mp-r0drv-linux.c                  time-r0drv-linux.c
+process-r0drv-linux.c             timer-r0drv-linux.c
+RTLogWriteDebugger-r0drv-linux.c  waitqueue-r0drv-linux.h
+semeventmulti-r0drv-linux.c
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxguest/VBox:
+logbackdoor.c  log-vbox.c  RTLogWriteVmm-amd64-x86.c  VBoxLnxModInline.h
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxsf:
+dirops.c              umoddi3.c
+divdi3.c              utils.c
+include               VBox
+lnkops.c              VBoxGuestR0LibGenericRequest.c
+Makefile              VBoxGuestR0LibHGCM.c
+Makefile-footer.gmk   VBoxGuestR0LibIdc.c
+Makefile-header.gmk   VBoxGuestR0LibIdc-unix.c
+moddi3.c              VBoxGuestR0LibInit.c
+product-generated.h   VBoxGuestR0LibInternal.h
+qdivrem.c             VBoxGuestR0LibPhysHeap.c
+quad.h                VBoxGuestR0LibSharedFolders.c
+r0drv                 vbsfmount.h
+regops.c              version-generated.h
+revision-generated.h  vfsmod.c
+udivdi3.c             vfsmod.h
+udivmoddi4.c
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxsf/include:
+iprt  VBox
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxsf/include/iprt:
+alloc.h          assert.h   linux       nocrt        string.h  x86-helpers.h
+asm-amd64-x86.h  cdefs.h    list.h      param.h      time.h
+asm.h            errcore.h  log.h       path.h       types.h
+asm-math.h       err.h      mangling.h  semaphore.h  uint64.h
+asm-mem.h        fs.h       mem.h       stdarg.h     uni.h
+assertcompile.h  latin1.h   memobj.h    stdint.h     utf16.h
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxsf/include/iprt/linux:
+version.h
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxsf/include/iprt/nocrt:
+limits.h
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxsf/include/VBox:
+cdefs.h    shflsvc.h             VBoxGuestLibSharedFolders.h
+err.h      types.h               VBoxGuestLibSharedFoldersInline.h
+log.h      VBoxGuestCoreTypes.h  VBoxGuestMangling.h
+ostypes.h  VBoxGuest.h           VMMDevCoreTypes.h
+param.h    VBoxGuestLib.h        VMMDev.h
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxsf/r0drv:
+linux
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxsf/r0drv/linux:
+the-linux-kernel.h
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxsf/VBox:
+VBoxLnxModInline.h
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxvideo:
+hgsmi_base.c         Makefile-header.gmk   vbox_err.h    vbox_ttm.c
+hgsmi_channels.h     modesetting.c         vbox_fb.c     vboxvideo_guest.h
+hgsmi_ch_setup.h     product-generated.h   vbox_hgsmi.c  vboxvideo.h
+hgsmi_context.h      revision-generated.h  vbox_irq.c    vboxvideo_vbe.h
+hgsmi_defs.h         VBox                  vbox_main.c   vbva_base.c
+Makefile             vbox_drv.c            vbox_mode.c   version-generated.h
+Makefile-footer.gmk  vbox_drv.h            vbox_prime.c
+
+/./opt/VBoxGuestAdditions-7.2.22/src/vboxguest-7.2.22/vboxvideo/VBox:
+VBoxLnxModInline.h
+
+/./proc:
+1     1583  3111  3356  3771  4959  750         buddyinfo      modules
+1036  1585  3120  3358  3789  4961  751         bus            mounts
+1043  16    3126  3361  3790  4990  752         cgroups        mtrr
+1044  17    3152  3362  38    4995  753         cmdline        net
+1045  18    3158  3383  3872  4998  754         consoles       pagetypeinfo
+1047  19    3159  34    3898  4999  755         cpuinfo        partitions
+1048  2     3160  3414  39    5     77          crypto         schedstat
+1050  20    3175  3425  3960  50    78          devices        scsi
+1051  21    3176  3454  3967  5000  79          diskstats      self
+1053  22    3194  3460  3984  5013  8           dma            slabinfo
+1054  23    32    3471  4     5021  81          driver         softirqs
+1055  24    3207  3483  40    51    82          dynamic_debug  stat
+1058  2448  3208  35    4020  52    83          execdomains    swaps
+1059  25    3209  3500  4067  53    845         filesystems    sys
+1060  27    3215  3515  41    54    88          fs             sysrq-trigger
+1061  280   3217  3541  419   6     890         interrupts     sysvipc
+1066  281   3220  3549  42    611   94          iomem          thread-self
+11    2817  3222  3553  43    618   954         ioports        timer_list
+1100  29    3223  3595  44    627   955         irq            tty
+1123  2964  3232  3596  4411  628   962         kallsyms       uptime
+1148  2980  3243  3597  45    629   965         kcore          version
+1154  2982  3245  36    46    631   966         keys           vmallocinfo
+1159  2999  3251  3600  4687  632   967         key-users      vmstat
+1162  3     3264  3601  4732  636   969         kmsg           zoneinfo
+1172  30    3291  3674  48    7     971         kpagecgroup
+1174  3013  3299  3677  4830  707   972         kpagecount
+1176  3019  33    3698  4855  713   973         kpageflags
+1262  3026  3302  3701  49    72    991         loadavg
+14    3031  3303  3712  4905  746   993         locks
+1474  3082  3305  3728  4928  747   acpi        mdstat
+15    3084  3323  3755  4934  748   asound      meminfo
+1545  31    3324  3756  4937  749   bootconfig  misc
+
+/./proc/1:
+ls: cannot read symbolic link '/./proc/1/cwd': Permission denied
+ls: cannot read symbolic link '/./proc/1/root': Permission denied
+ls: cannot read symbolic link '/./proc/1/exe': Permission denied
+arch_status         fd                 net            setgroups
+attr                fdinfo             ns             smaps
+autogroup           gid_map            numa_maps      smaps_rollup
+auxv                io                 oom_adj        stack
+cgroup              ksm_merging_pages  oom_score      stat
+clear_refs          ksm_stat           oom_score_adj  statm
+cmdline             limits             pagemap        status
+comm                loginuid           patch_state    syscall
+coredump_filter     map_files          personality    task
+cpu_resctrl_groups  maps               projid_map     timens_offsets
+cpuset              mem                root           timers
+cwd                 mountinfo          sched          timerslack_ns
+environ             mounts             schedstat      uid_map
+exe                 mountstats         sessionid      wchan
+
+/./proc/1/attr:
+current  exec  fscreate  keycreate  prev  sockcreate
+ls: cannot open directory '/./proc/1/fd': Permission denied
+ls: cannot open directory '/./proc/1/fdinfo': Permission denied
+ls: cannot open directory '/./proc/1/map_files': Permission denied
+
+/./proc/1/net:
+anycast6      if_inet6       mcfilter6            raw        softnet_stat
+arp           igmp           netfilter            raw6       stat
+connector     igmp6          netlink              route      tcp
+dev           ip6_flowlabel  netstat              rt6_stats  tcp6
+dev_mcast     ip6_mr_cache   nf_conntrack         rt_acct    udp
+dev_snmp6     ip6_mr_vif     nf_conntrack_expect  rt_cache   udp6
+fib_trie      ip_mr_cache    packet               snmp       udplite
+fib_triestat  ip_mr_vif      protocols            snmp6      udplite6
+icmp          ipv6_route     psched               sockstat   unix
+icmp6         mcfilter       ptype                sockstat6  xfrm_stat
+
+/./proc/1/net/dev_snmp6:
+enp0s3  lo
+
+/./proc/1/net/netfilter:
+nf_log
+
+/./proc/1/net/stat:
+arp_cache  ndisc_cache  nf_conntrack  rt_cache
+ls: cannot open directory '/./proc/1/ns': Permission denied
+
+/./proc/1/task:
+1
+
+/./proc/1/task/1:
+ls: cannot read symbolic link '/./proc/1/task/1/cwd': Permission denied
+ls: cannot read symbolic link '/./proc/1/task/1/root': Permission denied
+ls: cannot read symbolic link '/./proc/1/task/1/exe': Permission denied
+arch_status         fd                 ns             setgroups
+attr                fdinfo             numa_maps      smaps
+auxv                gid_map            oom_adj        smaps_rollup
+cgroup              io                 oom_score      stack
+children            ksm_merging_pages  oom_score_adj  stat
+clear_refs          ksm_stat           pagemap        statm
+cmdline             limits             patch_state    status
+comm                loginuid           personality    syscall
+cpu_resctrl_groups  maps               projid_map     uid_map
+cpuset              mem                root           wchan
+cwd                 mountinfo          sched
+environ             mounts             schedstat
+exe                 net                sessionid
+
+/./proc/1/task/1/attr:
+current  exec  fscreate  keycreate  prev  sockcreate
+ls: cannot open directory '/./proc/1/task/1/fd': Permission denied
+ls: cannot open directory '/./proc/1/task/1/fdinfo': Permission denied
+
+/./proc/1/task/1/net:
+anycast6      if_inet6       mcfilter6            raw        softnet_stat
+arp           igmp           netfilter            raw6       stat
+connector     igmp6          netlink              route      tcp
+dev           ip6_flowlabel  netstat              rt6_stats  tcp6
+dev_mcast     ip6_mr_cache   nf_conntrack         rt_acct    udp
+dev_snmp6     ip6_mr_vif     nf_conntrack_expect  rt_cache   udp6
+fib_trie      ip_mr_cache    packet               snmp       udplite
+fib_triestat  ip_mr_vif      protocols            snmp6      udplite6
+icmp          ipv6_route     psched               sockstat   unix
+icmp6         mcfilter       ptype                sockstat6  xfrm_stat
+
+/./proc/1/task/1/net/dev_snmp6:
+enp0s3  lo
+
+/./proc/1/task/1/net/netfilter:
+nf_log
+
+/./proc/1/task/1/net/stat:
+arp_cache  ndisc_cache  nf_conntrack  rt_cache
+ls: cannot open directory '/./proc/1/task/1/ns': Permission denied
+
+/./proc/1036:
+ls: cannot read symbolic link '/./proc/1036/cwd': Permission denied
+ls: cannot read symbolic link '/./proc/1036/root': Permission denied
+ls: cannot read symbolic link '/./proc/1036/exe': Permission denied
+arch_status         fd                 net            setgroups
+attr                fdinfo             ns             smaps
+autogroup           gid_map            numa_maps      smaps_rollup
+auxv                io                 oom_adj        stack
+cgroup              ksm_merging_pages  oom_score      stat
+clear_refs          ksm_stat           oom_score_adj  statm
+cmdline             limits             pagemap        status
+comm                loginuid           patch_state    syscall
+coredump_filter     map_files          personality    task
+cpu_resctrl_groups  maps               projid_map     timens_offsets
+cpuset              mem                root           timers
+cwd                 mountinfo          sched          timerslack_ns
+environ             mounts             schedstat      uid_map
+exe                 mountstats         sessionid      wchan
+
+/./proc/1036/attr:
+current  exec  fscreate  keycreate  prev  sockcreate
+ls: cannot open directory '/./proc/1036/fd': Permission denied
+ls: cannot open directory '/./proc/1036/fdinfo': Permission denied
+ls: cannot open directory '/./proc/1036/map_files': Permission denied
+
+/./proc/1036/net:
+anycast6      if_inet6       mcfilter6            raw        softnet_stat
+arp           igmp           netfilter            raw6       stat
+connector     igmp6          netlink              route      tcp
+dev           ip6_flowlabel  netstat              rt6_stats  tcp6
+dev_mcast     ip6_mr_cache   nf_conntrack         rt_acct    udp
+dev_snmp6     ip6_mr_vif     nf_conntrack_expect  rt_cache   udp6
+fib_trie      ip_mr_cache    packet               snmp       udplite
+fib_triestat  ip_mr_vif      protocols            snmp6      udplite6
+icmp          ipv6_route     psched               sockstat   unix
+icmp6         mcfilter       ptype                sockstat6  xfrm_stat
+
+/./proc/1036/net/dev_snmp6:
+enp0s3  lo
+
+/./proc/1036/net/netfilter:
+nf_log
+
+/./proc/1036/net/stat:
+arp_cache  ndisc_cache  nf_conntrack  rt_cache
+ls: cannot open directory '/./proc/1036/ns': Permission denied
+
+/./proc/1036/task:
+1036
+
+/./proc/1036/task/1036:
+ls: cannot read symbolic link '/./proc/1036/task/1036/cwd': Permission denied
+ls: cannot read symbolic link '/./proc/1036/task/1036/root': Permission denied
+ls: cannot read symbolic link '/./proc/1036/task/1036/exe': Permission denied
+arch_status         fd                 ns             setgroups
+attr                fdinfo             numa_maps      smaps
+auxv                gid_map            oom_adj        smaps_rollup
+cgroup              io                 oom_score      stack
+children            ksm_merging_pages  oom_score_adj  stat
+clear_refs          ksm_stat           pagemap        statm
+cmdline             limits             patch_state    status
+comm                loginuid           personality    syscall
+cpu_resctrl_groups  maps               projid_map     uid_map
+cpuset              mem                root           wchan
+cwd                 mountinfo          sched
+environ             mounts             schedstat
+exe                 net                sessionid
+
+/./proc/1036/task/1036/attr:
+current  exec  fscreate  keycreate  prev  sockcreate
+ls: cannot open directory '/./proc/1036/task/1036/fd': Permission denied
+ls: cannot open directory '/./proc/1036/task/1036/fdinfo': Permission denied
+
+/./proc/1036/task/1036/net:
+anycast6      if_inet6       mcfilter6            raw        softnet_stat
+arp           igmp           netfilter            raw6       stat
+connector     igmp6          netlink              route      tcp
+dev           ip6_flowlabel  netstat              rt6_stats  tcp6
+dev_mcast     ip6_mr_cache   nf_conntrack         rt_acct    udp
+dev_snmp6     ip6_mr_vif     nf_conntrack_expect  rt_cache   udp6
+fib_trie      ip_mr_cache    packet               snmp       udplite
+fib_triestat  ip_mr_vif      protocols            snmp6      udplite6
+icmp          ipv6_route     psched               sockstat   unix
+icmp6         mcfilter       ptype                sockstat6  xfrm_stat
+
+/./proc/1036/task/1036/net/dev_snmp6:
+enp0s3  lo
+
+/./proc/1036/task/1036/net/netfilter:^C
+danesmith03@server1:~$ ls -R /. | less
+ls: cannot open directory '/./boot/efi/EFI/redhat': Permission denied
+ls: cannot open directory '/./boot/grub2': Permission denied
+ls: cannot open directory '/./boot/loader/entries': Permission denied
+danesmith03@server1:~$ ls > /dev/tty1
+bash: /dev/tty1: Permission denied
+danesmith03@server1:~$
