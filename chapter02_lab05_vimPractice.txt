@@ -1,0 +1,19 @@
+===== Lab session: 2026-12-15 16:59 =====
+danesmith03@server1:~$ vim ~/testfile
+e]7777;C 1797375594.845477[lab] vim  :w
+[lab] vim  :3
+[lab] vim  :%s/ox/OX/g
+[lab] vim  :wq
+[lab] changes to /home/danesmith03/testfile:
+--- before
++++ after
+@@ -0,0 +1,8 @@
++cow
++sheep
++chicken
++tree
++farm
++snake
++fish
++OXygen
+danesmith03@server1:~$
