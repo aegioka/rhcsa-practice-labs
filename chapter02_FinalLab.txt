@@ -1,0 +1,184 @@
+===== Lab session: 2026-12-18 11:16 =====
+[tm1] danesmith03@server1:~$ vim .bashrc
+[lab] vim  :wq
+[lab] changes to .bashrc:
+--- before
++++ after
+@@ -1,4 +1,5 @@
+ # .bashrc
++COLOR=red
+ # Source global definitions
+ if [ -f /etc/bashrc ]; then
+     . /etc/bashrc
+[tm1] danesmith03@server1:~$ exit
+exit
+[tm2] danesmith03@server1:~$ echo $COLOR
+red
+[tm2] danesmith03@server1:~$ man -k password
+chage (1)            - change user password expiry information
+chgpasswd (8)        - update group passwords in batch mode
+chpasswd (8)         - update passwords in batch mode
+CMS_decrypt_set1_password (3ossl) - decrypt content from a CMS envelopedData structure
+cracklib-check (8)   - Check passwords using libcrack2
+create-cracklib-dict (8) - Check passwords using libcrack2
+endpwent (3)         - get password file entry
+endspent (3)         - get shadow password file entry
+EVP_BytesToKey (3ossl) - password based encryption routine
+EVP_PBE_alg_add (3ossl) - Password based encryption routines
+EVP_PBE_alg_add_type (3ossl) - Password based encryption routines
+EVP_PBE_CipherInit (3ossl) - Password based encryption routines
+EVP_PBE_CipherInit_ex (3ossl) - Password based encryption routines
+EVP_PBE_find (3ossl) - Password based encryption routines
+EVP_PBE_find_ex (3ossl) - Password based encryption routines
+EVP_PBE_scrypt (3ossl) - PKCS#5 Password based encryption routines
+EVP_PBE_scrypt_ex (3ossl) - PKCS#5 Password based encryption routines
+tpm2_policypassword (1) - Enables binding a policy to the authorization value of the authorized TPM ob...
+fgetpwent (3)        - get password file entry
+fgetspent (3)        - get shadow password file entry
+fgetspent_r (3)      - get shadow password file entry
+getpass (3)          - get a password
+getpw (3)            - reconstruct password line entry
+getpwent (3)         - get password file entry
+getpwnam (3)         - get password file entry
+getpwnam_r (3)       - get password file entry
+getpwuid (3)         - get password file entry
+getpwuid_r (3)       - get password file entry
+getspent (3)         - get shadow password file entry
+getspent_r (3)       - get shadow password file entry
+getspnam (3)         - get shadow password file entry
+getspnam_r (3)       - get shadow password file entry
+git-credential-cache (1) - Helper to temporarily store passwords in memory
+gitcredentials (7)   - Providing usernames and passwords to Git
+grpconv (8)          - convert to and from shadow passwords and groups
+grpunconv (8)        - convert to and from shadow passwords and groups
+grub2-set-password (8) - generate the user.cfg file containing the hashed grub bootloader password
+grub2-mkpasswd-pbkdf2 (1) - generate hashed password for GRUB
+grub2-setpassword (8) - generate the user.cfg file containing the hashed grub bootloader password
+jose-jwe-enc (1)     - Encrypts plaintext using one or more JWK/password
+lckpwdf (3)          - get shadow password file entry
+login.defs (5)       - shadow password suite configuration
+nvme-sed-password (1) - Change the locking password of a SED device
+openssl-passwd (1ossl) - compute password hashes
+openssl-srp (1ossl)  - maintain SRP password file
+OSSL_CRMF_pbm_new (3ossl) - functions for producing Password-Based MAC (PBM)
+OSSL_CRMF_pbmp_new (3ossl) - functions for producing Password-Based MAC (PBM)
+OSSL_DECODER_CTX_set_pem_password_cb (3ossl) - Decoder routines to decode EVP_PKEYs
+OSSL_ENCODER_CTX_set_pem_password_cb (3ossl) - Encoder routines to encode EVP_PKEYs
+pam_pwhistory (8)    - PAM module to remember last passwords
+pam_pwquality (8)    - PAM module to perform password quality checking
+pam_systemd_loadkey (8) - Read password from kernel keyring and set it as PAM authtok
+pam_unix (8)         - Module for traditional password authentication
+passwd (1)           - change user password
+passwd (5)           - password file
+passwd2des (3)       - RFS password encryption
+password-auth (5)    - Common configuration file for PAMified services
+pem_password_cb (3ossl) - PEM routines
+PKCS12_key_gen_asc (3ossl) - PKCS#12 Password based key derivation
+PKCS12_key_gen_asc_ex (3ossl) - PKCS#12 Password based key derivation
+PKCS12_key_gen_uni (3ossl) - PKCS#12 Password based key derivation
+PKCS12_key_gen_uni_ex (3ossl) - PKCS#12 Password based key derivation
+PKCS12_key_gen_utf8 (3ossl) - PKCS#12 Password based key derivation
+PKCS12_key_gen_utf8_ex (3ossl) - PKCS#12 Password based key derivation
+PKCS12_newpass (3ossl) - change the password of a PKCS12 structure
+PKCS12_pbe_crypt (3ossl) - PKCS#12 Password based encryption
+PKCS12_pbe_crypt_ex (3ossl) - PKCS#12 Password based encryption
+PKCS12_PBE_keyivgen (3ossl) - PKCS#12 Password based encryption
+PKCS12_PBE_keyivgen_ex (3ossl) - PKCS#12 Password based encryption
+PKCS5_pbe2_set (3ossl) - PKCS#5 Password based encryption routines
+PKCS5_pbe2_set_iv (3ossl) - PKCS#5 Password based encryption routines
+PKCS5_pbe2_set_iv_ex (3ossl) - PKCS#5 Password based encryption routines
+PKCS5_pbe2_set_scrypt (3ossl) - PKCS#5 Password based encryption routines
+PKCS5_PBE_keyivgen (3ossl) - PKCS#5 Password based encryption routines
+PKCS5_PBE_keyivgen_ex (3ossl) - PKCS#5 Password based encryption routines
+PKCS5_pbe_set (3ossl) - PKCS#5 Password based encryption routines
+PKCS5_pbe_set0_algor (3ossl) - PKCS#5 Password based encryption routines
+PKCS5_pbe_set0_algor_ex (3ossl) - PKCS#5 Password based encryption routines
+PKCS5_pbe_set_ex (3ossl) - PKCS#5 Password based encryption routines
+PKCS5_PBKDF2_HMAC (3ossl) - password based derivation routines with salt and iteration count
+PKCS5_PBKDF2_HMAC_SHA1 (3ossl) - password based derivation routines with salt and iteration count
+PKCS5_pbkdf2_set (3ossl) - PKCS#5 Password based encryption routines
+PKCS5_pbkdf2_set_ex (3ossl) - PKCS#5 Password based encryption routines
+PKCS5_v2_PBE_keyivgen (3ossl) - PKCS#5 Password based encryption routines
+PKCS5_v2_PBE_keyivgen_ex (3ossl) - PKCS#5 Password based encryption routines
+PKCS5_v2_scrypt_keyivgen (3ossl) - PKCS#5 Password based encryption routines
+PKCS5_v2_scrypt_keyivgen_ex (3ossl) - PKCS#5 Password based encryption routines
+putpwent (3)         - write a password file entry
+putspent (3)         - get shadow password file entry
+pwck (8)             - verify the integrity of password files
+pwconv (8)           - convert to and from shadow passwords and groups
+pwhistory_helper (8) - Helper binary that transfers password hashes from passwd or shadow to opasswd
+pwmake (1)           - simple tool for generating random relatively easily pronounceable passwords
+pwscore (1)          - simple configurable tool for checking quality of a password
+pwunconv (8)         - convert to and from shadow passwords and groups
+secret-tool (1)      - Store and retrieve passwords
+setpwent (3)         - get password file entry
+setspent (3)         - get shadow password file entry
+sgetspent (3)        - get shadow password file entry
+sgetspent_r (3)      - get shadow password file entry
+shadow (3)           - encrypted password file routines
+shadow (5)           - shadowed password file
+smbpasswd (5)        - The Samba encrypted password file
+sq-key-password (1)  - Change the password protecting secret key material
+sq-key-subkey-password (1) - Change the password protecting secret key material
+SSL_CTX_set_srp_password (3ossl) - SRP control operations
+systemd-ask-password (1) - Query the user for a system password
+systemd-ask-password-console.path (8) - Query the user for system passwords on the console and via wall
+systemd-ask-password-console.service (8) - Query the user for system passwords on the console and via ...
+systemd-ask-password-wall.path (8) - Query the user for system passwords on the console and via wall
+systemd-ask-password-wall.service (8) - Query the user for system passwords on the console and via wall
+systemd-tty-ask-password-agent (1) - List or process pending systemd password requests
+ulckpwdf (3)         - get shadow password file entry
+unix_chkpwd (8)      - Helper binary that verifies the password of the current user
+unix_update (8)      - Helper binary that updates the password of a given user
+vigr (8)             - edit the password, group, shadow-password or shadow-group file
+vipw (8)             - edit the password, group, shadow-password or shadow-group file
+xcrypt (3)           - RFS password encryption
+xdecrypt (3)         - RFS password encryption
+xencrypt (3)         - RFS password encryption
+[tm2] danesmith03@server1:~$ man passwd
+[tm2] danesmith03@server1:~$ ls -al wergihl * &> /tmp/lsoutput
+[tm2] danesmith03@server1:~$ cat /tmp/lsoutput
+ls: cannot access 'wergihl': No such file or directory
+-rw-r--r--. 1 danesmith03 danesmith03 47 Dec 15 17:01 testfile
+
+Desktop:
+total 8
+drwxr-xr-x.  4 danesmith03 danesmith03   35 Dec 12 12:11 .
+drwx------. 16 danesmith03 danesmith03 4096 Dec 18 11:17 ..
+drwxr-xr-x.  3 danesmith03 danesmith03   49 Dec 16 02:34 labHelper
+drwxr-xr-x.  3 danesmith03 danesmith03 4096 Dec 18 11:01 labs
+
+Documents:
+total 4
+drwxr-xr-x.  2 danesmith03 danesmith03    6 Dec 11 00:18 .
+drwx------. 16 danesmith03 danesmith03 4096 Dec 18 11:17 ..
+
+Downloads:
+total 4
+drwxr-xr-x.  2 danesmith03 danesmith03    6 Dec 11 00:18 .
+drwx------. 16 danesmith03 danesmith03 4096 Dec 18 11:17 ..
+
+Music:
+total 4
+drwxr-xr-x.  2 danesmith03 danesmith03    6 Dec 11 00:18 .
+drwx------. 16 danesmith03 danesmith03 4096 Dec 18 11:17 ..
+
+Pictures:
+total 4
+drwxr-xr-x.  2 danesmith03 danesmith03    6 Dec 11 00:18 .
+drwx------. 16 danesmith03 danesmith03 4096 Dec 18 11:17 ..
+
+Public:
+total 4
+drwxr-xr-x.  2 danesmith03 danesmith03    6 Dec 11 00:18 .
+drwx------. 16 danesmith03 danesmith03 4096 Dec 18 11:17 ..
+
+Templates:
+total 4
+drwxr-xr-x.  2 danesmith03 danesmith03    6 Dec 11 00:18 .
+drwx------. 16 danesmith03 danesmith03 4096 Dec 18 11:17 ..
+
+Videos:
+total 4
+drwxr-xr-x.  2 danesmith03 danesmith03    6 Dec 11 00:18 .
+drwx------. 16 danesmith03 danesmith03 4096 Dec 18 11:17 ..
